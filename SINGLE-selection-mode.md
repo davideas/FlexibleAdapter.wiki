@@ -1,4 +1,3 @@
-### [Home](./) / Usage for SINGLE selection
 In your activity/fragment creation set the Mode SINGLE.
 In onListItemClick, call *toggleSeletion* to register the selection on that position:
 ``` java
