@@ -1,4 +1,4 @@
-## [Home](../) / Usage for Multi Selection
+## [Home](../) / Usage for MULTI selection
 In your activity/fragment change the Modes for the _ActionMode_ object.
 ``` java
 public class MainActivity extends AppCompatActivity implements
