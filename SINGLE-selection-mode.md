@@ -1,4 +1,4 @@
-### SINGLE selection mode
+### [Home](../) / SINGLE selection mode
 In your activity/fragment creation set the Mode SINGLE.
 In onListItemClick, call *toggleSeletion* to register the selection on that position:
 ``` java
