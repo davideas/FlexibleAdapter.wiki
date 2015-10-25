@@ -39,7 +39,8 @@ static final class ViewHolder extends SimpleViewHolder implements View.OnClickLi
 	 */
 	private void toggleActivation() {
 		itemView.setActivated(mAdapter.isSelected(getAdapterPosition()));
-		//mCustomView.animate();//Here you can execute the animation on the inner Object of this row.
+		//Now you can execute the animation on the inner Object of this row.
+		//mCustomView.animate();
 	}
 
 	@Override
