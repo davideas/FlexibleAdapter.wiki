@@ -1,4 +1,4 @@
-In your activity/fragment creation set the Mode SINGLE.
+In your Activity/Fragment creation set the Mode SINGLE.
 In onListItemClick, call *toggleSeletion* to register the selection on that position:
 ``` java
 public class MainActivity extends AppCompatActivity {
