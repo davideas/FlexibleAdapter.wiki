@@ -1,5 +1,5 @@
-Welcome to the FlexibleAdapter wiki!
-## Tutorial of the functionalities
+######Welcome to the FlexibleAdapter wiki!
+### Tutorial of the functionalities
 
 - Base item selection
 - [SINGLE selection mode](../SINGLE-selection-mode)
