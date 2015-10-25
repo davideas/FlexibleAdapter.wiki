@@ -1,7 +1,7 @@
 ######Welcome to the FlexibleAdapter wiki!
 ### Tutorial of the functionalities
 
-- [Base item selection](./1.-Base-item-selection)
+- [Base item selection](./1.-Single-item-selection)
 
 - [SINGLE selection mode](./2.-SINGLE-selection-mode)
 
