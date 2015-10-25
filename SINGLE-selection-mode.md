@@ -2,11 +2,14 @@ In your Activity/Fragment creation set the Mode SINGLE.
 In onListItemClick, call *toggleSeletion* to register the selection on that position:
 ``` java
 public class MainActivity extends AppCompatActivity {
+
+	private YoursAdapterClass mAdapter;
+
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		...
 		mAdapter = new YoursAdapterClass(..., ..., ...);
-		mAdapter.setMode(YoursAdapter.MODE_SINGLE);
+		mAdapter.setMode(YoursAdapterClass.MODE_SINGLE);
 		...
 	}
 
@@ -16,7 +19,7 @@ public class MainActivity extends AppCompatActivity {
 	}
 }
 ```
-When user scrolls or clicks on another item, we need to rebind the correct selection status of the previous selected items:
+When user scrolls or clicks on another item, we need to rebind the correct selection status of the previous selected items, otherwise the recycled View desynchronize the selection(!):
 ``` java
 @Override
 public void onBindViewHolder(final ViewHolder holder, int position) {
