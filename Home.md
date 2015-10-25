@@ -3,7 +3,7 @@
 
 - Base item selection
 - [SINGLE selection mode](../SINGLE-selection-mode)
-- MULTI selection mode
+- [MULTI selection mode](../MULTI-selection-mode)
 - Undo deleted items
 - FastScroller
 - SearchFilter
