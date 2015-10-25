@@ -5,14 +5,14 @@ public class MainActivity extends AppCompatActivity {
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		...
-		mAdapter = new YoursAdapter(..., ..., ...);
+		mAdapter = new YoursAdapterClass(..., ..., ...);
 		mAdapter.setMode(YoursAdapter.MODE_SINGLE);
 		...
 	}
 
 	@Override
 	public boolean onListItemClick(int position) {
-		toggleSelection(position);
+		mAdapter.toggleSelection(position);
 	}
 }
 ```
