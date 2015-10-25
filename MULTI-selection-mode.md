@@ -1,4 +1,4 @@
-In your activity/fragment change the Modes for the _ActionMode_ object.
+In your Activity/Fragment change the Modes for the _ActionMode_ object.
 ``` java
 public class MainActivity extends AppCompatActivity implements
 		ActionMode.Callback {
