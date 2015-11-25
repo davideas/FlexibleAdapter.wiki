@@ -7,9 +7,9 @@
 
 - [MULTI selection mode](./3.-MULTI-selection-mode)
 
-(Coming soon)
-- Undo deleted items 
+- [Undo](./4.-Undo) deleted items
 
+(Coming soon)
 - FastScroller
 
 - SearchFilter
