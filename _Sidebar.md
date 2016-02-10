@@ -1,33 +1,23 @@
-**For version 4.2.0**
-
+##### 4.2.0
 - [Simple item selection](./4.x-%7C-1.-Simple-item-selection)
-
 - [SINGLE selection mode](./4.x-%7C-2.-SINGLE-selection-mode)
-
 - [MULTI selection mode](./4.x-%7C-3.-MULTI-selection-mode)
+- [Undo deleted items](./4.x-%7C-4.-Undo)
 
-- [Undo](./4.x-%7C-4.-Undo) deleted items
-
-**NEW! Coming soon for version 5.0.0**
-
+##### 5.0.0 (coming soon)
 - [Item interfaces](./5.x-%7C-1.-item-interfaces)
+- [ViewHolders](./5.x-%7C-)
+- [Simple item selection](./5.x-%7C-)
+- [SINGLE selection mode](./5.x-%7C-)
+- [MULTI selection mode](./5.x-%7C-)
+- [Restore deleted items](./5.x-%7C-)
+- [FastScroller](./5.x-%7C-)
+- [Search Filter](./5.x-%7C-)
+- [Adapter Animations](./5.x-%7C-)
+- [Expandable methods](./5.x-%7C-)
+- [Drag&Drop and Swipe](./5.x-%7C-)
 
-- FlexibleViewHolder & ExpandableViewHolder
-
-- Simple item selection
-
-- SINGLE selection mode
-
-- MULTI selection mode (+ActionModeHelper)
-
-- Restore deleted items (+UndoHelper)
-
-- FastScroller
-
-- Search Filter
-
-- Adapter Animations (+AnimatorHelper)
-
-- Expandable methods
-
-- Drag&Drop and Swipe
+##### Helpers for 5.x (coming soon)
+- [ActionModeHelper](./5.x-%7C-)
+- [UndoHelper](./5.x-%7C-)
+- [AnimatorHelper](./5.x-%7C-)
