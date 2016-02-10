@@ -3,13 +3,13 @@
 
 **For version 4.2.0**
 
-- [Simple item selection](./1.-Simple-item-selection)
+- [Simple item selection](./4.x-%7C-1.-Simple-item-selection)
 
-- [SINGLE selection mode](./2.-SINGLE-selection-mode)
+- [SINGLE selection mode](./4.x-%7C-2.-SINGLE-selection-mode)
 
-- [MULTI selection mode](./3.-MULTI-selection-mode)
+- [MULTI selection mode](./4.x-%7C-3.-MULTI-selection-mode)
 
-- [Undo](./4.-Undo) deleted items
+- [Undo](./4.x-%7C-4.-Undo) deleted items
 
 **NEW! Coming soon for version 5.0.0**
 
