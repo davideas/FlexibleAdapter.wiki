@@ -22,7 +22,7 @@ Thanks to the _item interfaces_, which internally hold some precious flags, the 
 Important thing to mention is that, the Adapter works on the list you pass, therefore, always create a copy by passing `new ArrayList<T>(originalList);` (this can change in the future if requested).
 
 - [Item interfaces](./5.x-%7C-item-interfaces)<br/>
-`IFlexible` `IExpandable` `ISectionable` `IFilterable` `IAnimable.`
+`IFlexible` `IExpandable` `ISectionable` `IFilterable` `IAnimable`
 
 - [ViewHolders](./5.x-%7C-)<br/>
 `FlexibleViewHolder` `ExpandableViewHolder`
