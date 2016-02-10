@@ -18,7 +18,7 @@
 - [Drag&Drop and Swipe](./5.x-%7C-)
 - [Adapter Animations](./5.x-%7C-)
 
-###### Helpers for 5.x (coming soon)
+##### Helpers for 5.x (coming soon)
 - [ActionModeHelper](./5.x-%7C-)
 - [UndoHelper](./5.x-%7C-)
 - [AnimatorHelper](./5.x-%7C-)
