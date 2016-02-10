@@ -13,7 +13,8 @@
 
 **NEW! Coming soon for version 5.0.0**
 
-- IFlexibleItem and IExpandableItem
+- Item Interfaces
+IFlexible, IExpandable, ISectionable, IFilterable, IAnimable)
 
 - FlexibleViewHolder & ExpandableViewHolder
 
