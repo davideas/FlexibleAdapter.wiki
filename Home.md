@@ -21,33 +21,33 @@ Thanks to the _item interfaces_, which internally hold some precious flags, the 
 <p>_Adapter_ and _ViewHolders_, have some configuration where the developer can customize the behaviors. Description of the setters are in the respective wiki pages.<br/>
 Important thing to mention is that, the Adapter works on the list you pass, therefore, always create a copy by passing `new ArrayList<T>(originalList);` (this can change in the future if requested).
 
-- [Item interfaces](./5.x-%7C-item-interfaces)<br/>
+- [Item interfaces]<br/>
 `IFlexible` `IExpandable` `ISectionable` `IFilterable` `IAnimable`
 
-- [ViewHolders](./5.x-%7C-)<br/>
+- [ViewHolders]<br/>
 `FlexibleViewHolder` `ExpandableViewHolder`
 
-- [Selection modes](./5.x-%7C-)<br/>
+- [Selection modes]<br/>
 `IDLE` `SINGLE` `MULTI`
 
-- [Restore deleted items](./5.x-%7C-)
+- [Restore deleted items]
 
-- [FastScroller](./5.x-%7C-)
+- [FastScroller]
 
-- [Search Filter](./5.x-%7C-)
+- [Search Filter]
 
-- [Headers and Sections](./5.x-%7C-)
+- [Headers and Sections]
 
-- [Expandable methods](./5.x-%7C-)
+- [Expandable methods]
 
-- [Drag&Drop and Swipe](./5.x-%7C-)
+- [Drag&Drop and Swipe]
 
-- [Adapter Animations](./5.x-%7C-)
+- [Adapter Animations]
 
 ###### Helpers for 5.x (coming soon)
 
-- [ActionModeHelper](./5.x-%7C-)
+- [ActionModeHelper]
 
-- [UndoHelper](./5.x-%7C-)
+- [UndoHelper]
 
-- [AnimatorHelper](./5.x-%7C-)
+- [AnimatorHelper]
