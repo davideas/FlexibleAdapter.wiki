@@ -14,13 +14,12 @@
 
 ###### 5.0.0 (coming soon)
 
+- **[Library structure](./5.x-%7C-library-structure)**<br/>
 The library has been rebuilt and classes refactored in order to have the following functionalities.<br/>
 Thanks to the _item interfaces_, which internally hold some precious flags, the Adapter can distinguish the status of each item and performs actions on each item keeping synchronized the main list.
 <p>The ViewHolders handle the events from the users and allow or disallow an action depending the current situation with the ActionMode and the item selection status.
 <p>_Adapter_ and _ViewHolders_, have some configuration where the developer can customize the behaviors. Description of the setters are in the respective wiki pages.<br/>
-Important thing to mention is that, the Adapter works on the list you pass, therefore, always create a copy by passing `new ArrayList<T>(originalList);` (this can change in the future if requested and motivated).
-
-- **[Library structure](./5.x-%7C-library-structure)**
+Important thing to mention is that, the Adapter works on the list you pass, therefore, always create a copy by passing `new ArrayList<T>(originalList);` (this can change in the future if requested).
 
 - [Item interfaces](./5.x-%7C-item-interfaces)<br/>
 `IFlexible` `IExpandable` `ISectionable` `IFilterable` `IAnimable.`
@@ -35,7 +34,7 @@ Important thing to mention is that, the Adapter works on the list you pass, ther
 
 - [FastScroller](./5.x-%7C-)
 
-- [Search Filter](./5.x-%7C-).
+- [Search Filter](./5.x-%7C-)
 
 - [Headers and Sections](./5.x-%7C-)
 
