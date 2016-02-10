@@ -1,6 +1,6 @@
 ######Welcome to the FlexibleAdapter wiki!
 ### Tutorial of the functionalities
-
+***
 **For version 4.2.0**
 
 - [Simple item selection](./4.x-%7C-1.-Simple-item-selection)
@@ -11,10 +11,10 @@
 
 - [Undo](./4.x-%7C-4.-Undo) deleted items
 
+***
 **NEW! Coming soon for version 5.0.0**
 
-- Item Interfaces
-IFlexible, IExpandable, ISectionable, IFilterable, IAnimable)
+- Item Interfaces _(IFlexible, IExpandable, ISectionable, IFilterable, IAnimable)_
 
 - FlexibleViewHolder & ExpandableViewHolder
 
