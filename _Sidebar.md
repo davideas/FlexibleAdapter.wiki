@@ -1,11 +1,11 @@
 ##### 4.2.0
-- [Simple item selection](./4.x-%7C-1.-Simple-item-selection)
-- [SINGLE selection mode](./4.x-%7C-2.-SINGLE-selection-mode)
-- [MULTI selection mode](./4.x-%7C-3.-MULTI-selection-mode)
-- [Undo deleted items](./4.x-%7C-4.-Undo)
+- [Simple item selection](./4.x-%7C-Simple-item-selection)
+- [SINGLE selection mode](./4.x-%7C-SINGLE-selection-mode)
+- [MULTI selection mode](./4.x-%7C-MULTI-selection-mode)
+- [Undo deleted items](./4.x-%7C-Undo)
 
 ##### 5.0.0 (coming soon)
-- [Item interfaces](./5.x-%7C-1.-item-interfaces)
+- [Item interfaces](./5.x-%7C-item-interfaces)
 - [ViewHolders](./5.x-%7C-)
 - [Simple item selection](./5.x-%7C-)
 - [SINGLE selection mode](./5.x-%7C-)
