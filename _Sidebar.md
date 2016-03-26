@@ -13,7 +13,7 @@
 - [Restore deleted items]
 - [FastScroller]
 - [Search Filter]
-- [Headers and Sections]
+- [Headers and Sections](5.x-%7C-Headers-and-Sections)
 - [Expandable methods]
 - [Drag&Drop and Swipe]
 - [Adapter Animations]
