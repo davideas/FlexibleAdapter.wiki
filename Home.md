@@ -36,7 +36,7 @@ Important thing to mention is that, the Adapter works on the list you pass, ther
 
 - [Search Filter]
 
-- [Headers and Sections]
+- [Headers and Sections](5.x-%7C-Headers-and-Sections)
 
 - [Expandable methods]
 
