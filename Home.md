@@ -21,10 +21,10 @@ Thanks to the _item interfaces_, which internally hold some precious flags, the 
 <p>_Adapter_ and _ViewHolders_, have some configuration where the developer can customize the behaviors. Description of the setters are in the respective wiki pages.<br/>
 Important thing to mention is that, the Adapter works on the list you pass, therefore, always create a copy by passing `new ArrayList<T>(originalList);` (this can change in the future if requested).
 
-- [How to use](./5.x-%7C-How-to-use)
+- [How to use](./5.x-%7C-How-to-use)<br/>
 Short step-by-step for Adapter creation and initialization
 
-- [Item interfaces](./5.x-%7C-item-interfaces)
+- [Item interfaces](./5.x-%7C-item-interfaces)<br/>
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IAnimable`
 
 - [ViewHolders]<br/>
