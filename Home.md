@@ -25,7 +25,7 @@ Important thing to mention is that, the Adapter works on the list you pass, ther
 Short step-by-step for Adapter creation and initialization
 
 - [Item interfaces](./5.x-%7C-item-interfaces)<br/>
-`IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IAnimable`
+`IFlexible` `IExpandable` `IHeader` `IHolder` `ISectionable` `IFilterable` `IAnimable`
 
 - [ViewHolders]<br/>
 `FlexibleViewHolder` `ExpandableViewHolder`
