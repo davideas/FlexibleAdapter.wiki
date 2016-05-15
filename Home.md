@@ -43,7 +43,7 @@ Short step-by-step for Adapter creation and initialization
 
 - [Expandable methods]
 
-- [Drag&Drop and Swipe]
+- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
 
 - [Adapter Animations]
 
