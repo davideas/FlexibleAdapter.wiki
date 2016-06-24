@@ -19,6 +19,7 @@
 - [Search Filter]
 - [Divider Item Decoration]
 - [Adapter Animations]
+- [Utils]
 
 ##### Helpers for 5.x (coming soon)
 - [ActionModeHelper]
