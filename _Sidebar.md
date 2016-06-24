@@ -7,16 +7,17 @@
 
 ##### 5.0.0 (coming soon)
 - **[Library structure](./5.x-%7C-library-structure)**
-- [How to use](./5.x-%7C-setting-up)
+- [Setting up](./5.x-%7C-setting-up)
 - [Item interfaces](./5.x-%7C-item-interfaces)
-- [ViewHolders]
-- [Selection modes]
-- [Restore deleted items]
-- [FastScroller]
-- [Search Filter]
+- [ViewHolders](./5.x-%7C-view-holders)
+- [Selection modes](./5.x-%7C-selection-modes)
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)
 - [Expandable methods]
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
+- [Restore deleted items]
+- [FastScroller]
+- [Search Filter]
+- [Divider Item Decoration]
 - [Adapter Animations]
 
 ##### Helpers for 5.x (coming soon)
