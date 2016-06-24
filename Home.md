@@ -35,16 +35,16 @@ Here 2 use cases are presented to create sections with _clickable sticky_ header
 Pre-implemented `ItemTouchHelperCallback`
 
 - [Restore deleted items]<br/>
-A complex routine where the items are restored at the right positions, even if the data set is changed.
+A complex routine where the items are restored at the right positions, even if the data set is changed
 
 - [FastScroller]<br/>
 
 - [Search Filter]<br/>
-Nicely animated effects.
+Nicely animated effects
 
 - [Adapter Animations]<br/>
-Fully customizable entry and scrolling animations.
-Coherent with normal item animations (coming soon).
+Fully customizable entry and scrolling animations<br/>
+Coherent with normal item animations (coming soon)
 
 ###### Extensions
 
