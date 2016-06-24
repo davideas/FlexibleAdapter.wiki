@@ -29,7 +29,7 @@ Short step-by-step for Adapter creation and initialization
 - [Expandable methods]<br/>
 
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)<br/>
-Pre-implemented ItemTouchHelperCallback
+Pre-implemented `ItemTouchHelperCallback`
 
 - [Restore deleted items]<br/>
 
@@ -41,6 +41,8 @@ Pre-implemented ItemTouchHelperCallback
 
 - [Adapter Animations]<br/>
 
+- [Utils]<br/>
+Highlight text and Dynamic background colors with ripple.
 
 ###### Helpers for 5.x (coming soon)
 
