@@ -21,12 +21,12 @@ Short step-by-step for Adapter creation and initialization
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder` `IAnimable`
 
 - [ViewHolders](./5.x-%7C-viewholders)<br/>
-`FlexibleViewHolder` `ExpandableViewHolder`
+`FlexibleViewHolder` `ExpandableViewHolder` (coming soon)
 
 ###### More deep into the functionalities
 
 - [Selection modes](./5.x-%7C-selection-modes)<br/>
-`IDLE` `SINGLE` `MULTI`
+`IDLE` `SINGLE` `MULTI` (coming soon)
 
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)<br/>
 The most searched functionality<br/>
