@@ -7,7 +7,7 @@
 
 ##### 5.0.0 (coming soon)
 - **[Library structure](./5.x-%7C-library-structure)**
-- [Setting up](./5.x-%7C-setting-up)
+- [Setting Up](./5.x-%7C-setting-up)
 - [Item interfaces](./5.x-%7C-item-interfaces)
 - [ViewHolders](./5.x-%7C-viewholders)
 - [Selection modes](./5.x-%7C-selection-modes)
