@@ -5,17 +5,18 @@
 - [MULTI selection mode](./4.x-%7C-MULTI-selection-mode)
 - [Undo deleted items](./4.x-%7C-Undo)
 
-##### 5.x
+##### 5.x (under revision!)
 - [API 5.0.0-b7](./5.0.0-b7-api)
 
-###### The basics
-- [Library structure](./5.x-%7C-library-structure)
-- [Setting Up](./5.x-%7C-setting-up)
-- [Item interfaces](./5.x-%7C-item-interfaces)
-- [ViewHolders](./5.x-%7C-viewholders)
+###### The basics (under revision!)
+- [Library structure](./5.x-%7C-Library-structure)
+- [Setting Up](./5.x-%7C-Setting-Up)
+- [Item interfaces](./5.x-%7C-Item-Interfaces)
+- [ViewHolders](./5.x-%7C-ViewHolders)
+- [Extension example](./5.x-%7C-Extension-example)
 
-###### Functionalities
-- [Selection modes](./5.x-%7C-selection-modes)
+###### Functionalities (under revision!)
+- [Selection modes](./5.x-%7C-Selection-Modes)
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)
 - [Expandable methods]
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
@@ -24,7 +25,7 @@
 - [Search Filter]
 - [Adapter Animations]
 
-###### Extensions
+###### Extensions (under revision!)
 - [Smooth Layout Managers]
 - [Divider Item Decoration]
 - [Utils]
