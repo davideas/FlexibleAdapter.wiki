@@ -1,11 +1,6 @@
 ##### [Home](./)
-##### 4.2.0
-- [Simple item selection](./4.x-%7C-Simple-item-selection)
-- [SINGLE selection mode](./4.x-%7C-SINGLE-selection-mode)
-- [MULTI selection mode](./4.x-%7C-MULTI-selection-mode)
-- [Undo deleted items](./4.x-%7C-Undo)
 
-##### 5.x
+###### API 5.x
 - [API 5.0.0-b7](./5.0.0-b7-api)*
 
 ###### The basics
@@ -22,16 +17,16 @@
 - [Expandable methods]
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
 - [Restore deleted items]
-- [FastScroller]
+- [FastScroller](5.x-%7C-FastScroller)*
 - [Search Filter]
 - [Adapter Animations]
 
 ###### Extensions
 - [Smooth Layout Managers]
 - [Divider Item Decoration]
-- [Utils]
-- [ActionModeHelper]
-- [UndoHelper]
+- [Utils](5.x-%7C-Utils)*
+- [ActionModeHelper](5.x-%7C-ActionModeHelper)*
+- [UndoHelper](5.x-%7C-UndoHelper)*
 - [AnimatorHelper]
 
 \* = _Under revision!_
