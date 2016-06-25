@@ -41,7 +41,7 @@ Here 2 use cases are presented to create sections with _clickable sticky_ header
 - [Expandable methods]<br/>
 Several functionalities around the expandable item have been implemented
 
-- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*<br/>
+- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)<br/>
 Pre-implemented `ItemTouchHelperCallback`
 
 - [Restore deleted items]<br/>
