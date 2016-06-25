@@ -31,7 +31,7 @@ An example of a how _FlexibleAdapter_ can be extended and customized
 
 ###### More deep into the functionalities
 
-- [Selection modes](./5.x-%7C-Selection-Modes)*<br/>
+- [Selection modes](./5.x-%7C-Selection-Modes)<br/>
 `IDLE` `SINGLE` `MULTI` (coming soon)
 
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)<br/>
