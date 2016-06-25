@@ -1,12 +1,12 @@
 ### Welcome to the FlexibleAdapter Wiki
 
-#### The Flexible API*
+#### The Flexible API
 
 - [5.0.0-b7](./5.0.0-b7-api) built on 2016.06.20 (coming soon!)
 
 #### Tutorial of the functionalities
 
-###### The basics*
+###### The basics
 
 - [Library structure](./5.x-%7C-Library-structure)<br/>
 The library has been completely rebuilt, deeply optimized and classes refactored in order to have a multitude of functionalities inside an <u>unique library</u>, without the need to adapt the code from different and not compatible third libraries.
@@ -20,18 +20,18 @@ Short step-by-step for Adapter creation and initialization
 - [Item interfaces](./5.x-%7C-Item-interfaces)<br/>
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder` `IAnimable`
 
-- [ViewHolders](./5.x-%7C-ViewHolders)<br/>
-`FlexibleViewHolder` `ExpandableViewHolder` (coming soon)
+- [ViewHolders](./5.x-%7C-ViewHolders)*<br/>
+`FlexibleViewHolder` `ExpandableViewHolder`
 
-- [Callbacks](./5.x-%7C-Callbacks)<br/>
-Events generated from the Adapter and the ViewHolders (coming soon)
+- [Callbacks](./5.x-%7C-Callbacks)*<br/>
+Events generated from the Adapter and the ViewHolders
 
-- [Extension example](./5.x-%7C-Extension-example)<br/>
-An example of a how _FlexibleAdapter_ can be extended and customized (coming soon)
+- [Extension example](./5.x-%7C-Extension-example)*<br/>
+An example of a how _FlexibleAdapter_ can be extended and customized
 
-###### More deep into the functionalities*
+###### More deep into the functionalities
 
-- [Selection modes](./5.x-%7C-Selection-Modes)<br/>
+- [Selection modes](./5.x-%7C-Selection-Modes)*<br/>
 `IDLE` `SINGLE` `MULTI` (coming soon)
 
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)<br/>
@@ -39,14 +39,16 @@ The most searched functionality<br/>
 Here 2 use cases are presented to create sections with _clickable sticky_ headers
 
 - [Expandable methods]<br/>
+Several functionalities around the expandable item have been implemented
 
-- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)<br/>
+- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*<br/>
 Pre-implemented `ItemTouchHelperCallback`
 
 - [Restore deleted items]<br/>
 A complex routine where the items are restored at the right positions, even if the data set is changed
 
 - [FastScroller]<br/>
+Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 
 - [Search Filter]<br/>
 Nicely animated effects
@@ -55,18 +57,22 @@ Nicely animated effects
 Fully customizable entry and scrolling animations<br/>
 Coherent with normal item animations (coming soon)
 
-###### Extensions*
+###### Extensions
 
 - [Smooth Layout Managers]<br/>
+Layout Managers that support Smooth scrolling
 
 - [Divider Item Decoration]<br/>
+Simple item decoration that supports the Section gaps
 
 - [Utils]<br/>
 Highlight text and Dynamic background colors with ripple
 
 - [ActionModeHelper]<br/>
+It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
 
 - [UndoHelper]<br/>
+The way how restoring deleted items it has been restructured
 
 - [AnimatorHelper]<br/>
 (Not yet analyzed)
