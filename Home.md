@@ -1,12 +1,12 @@
 ### Welcome to the FlexibleAdapter Wiki
 
-#### The Flexible API
+#### The Flexible API*
 
 - [5.0.0-b7](./5.0.0-b7-api) built on 2016.06.20 (coming soon!)
 
 #### Tutorial of the functionalities
 
-###### The basics
+###### The basics*
 
 - [Library structure](./5.x-%7C-Library-structure)<br/>
 The library has been completely rebuilt, deeply optimized and classes refactored in order to have a multitude of functionalities inside an <u>unique library</u>, without the need to adapt the code from different and not compatible third libraries.
@@ -23,7 +23,13 @@ Short step-by-step for Adapter creation and initialization
 - [ViewHolders](./5.x-%7C-ViewHolders)<br/>
 `FlexibleViewHolder` `ExpandableViewHolder` (coming soon)
 
-###### More deep into the functionalities
+- [Callbacks](./5.x-%7C-Callbacks) (coming soon)
+Events generated from the Adapter and the ViewHolders
+
+- [Extension example](./5.x-%7C-Extension-example) (coming soon)
+An example of a how FlexibleAdapter can be extended
+
+###### More deep into the functionalities*
 
 - [Selection modes](./5.x-%7C-Selection-Modes)<br/>
 `IDLE` `SINGLE` `MULTI` (coming soon)
@@ -49,7 +55,7 @@ Nicely animated effects
 Fully customizable entry and scrolling animations<br/>
 Coherent with normal item animations (coming soon)
 
-###### Extensions
+###### Extensions*
 
 - [Smooth Layout Managers]<br/>
 
@@ -64,5 +70,7 @@ Highlight text and Dynamic background colors with ripple
 
 - [AnimatorHelper]<br/>
 (Not yet analyzed)
+
+\* = _Under revision!_
 
 _<div align="right">[Start the Tutorial >](./5.x-%7C-library-structure)</div>_
