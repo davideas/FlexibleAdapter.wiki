@@ -5,28 +5,28 @@
 - [MULTI selection mode](./4.x-%7C-MULTI-selection-mode)
 - [Undo deleted items](./4.x-%7C-Undo)
 
-##### 5.x*
-- [API 5.0.0-b7](./5.0.0-b7-api)
+##### 5.x
+- [API 5.0.0-b7](./5.0.0-b7-api)*
 
-###### The basics*
+###### The basics
 - [Library structure](./5.x-%7C-Library-structure)
 - [Setting Up](./5.x-%7C-Setting-Up)
-- [Item interfaces](./5.x-%7C-Item-Interfaces)
-- [ViewHolders](./5.x-%7C-ViewHolders)
-- [Callbacks](./5.x-%7C-Callbacks)
-- [Extension example](./5.x-%7C-Extension-example)
+- [Item interfaces](./5.x-%7C-Item-Interfaces)*
+- [ViewHolders](./5.x-%7C-ViewHolders)*
+- [Callbacks](./5.x-%7C-Callbacks)*
+- [Extension example](./5.x-%7C-Extension-example)*
 
-###### Functionalities*
-- [Selection modes](./5.x-%7C-Selection-Modes)
+###### Functionalities
+- [Selection modes](./5.x-%7C-Selection-Modes)*
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)
 - [Expandable methods]
-- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
+- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*
 - [Restore deleted items]
 - [FastScroller]
 - [Search Filter]
 - [Adapter Animations]
 
-###### Extensions*
+###### Extensions
 - [Smooth Layout Managers]
 - [Divider Item Decoration]
 - [Utils]
