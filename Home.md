@@ -23,11 +23,11 @@ Short step-by-step for Adapter creation and initialization
 - [ViewHolders](./5.x-%7C-ViewHolders)<br/>
 `FlexibleViewHolder` `ExpandableViewHolder` (coming soon)
 
-- [Callbacks](./5.x-%7C-Callbacks) (coming soon)
-Events generated from the Adapter and the ViewHolders
+- [Callbacks](./5.x-%7C-Callbacks)<br/>
+Events generated from the Adapter and the ViewHolders (coming soon)
 
-- [Extension example](./5.x-%7C-Extension-example) (coming soon)
-An example of a how FlexibleAdapter can be extended
+- [Extension example](./5.x-%7C-Extension-example)</br/>
+An example of a how FlexibleAdapter can be extended (coming soon)
 
 ###### More deep into the functionalities*
 
