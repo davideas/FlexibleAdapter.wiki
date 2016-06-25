@@ -8,24 +8,24 @@
 
 ###### The basics
 
-- [Library structure](./5.x-%7C-library-structure)<br/>
+- [Library structure](./5.x-%7C-Library-structure)<br/>
 The library has been completely rebuilt, deeply optimized and classes refactored in order to have a multitude of functionalities inside an <u>unique library</u>, without the need to adapt the code from different and not compatible third libraries.
 <p>Thanks to the new concept of _item interfaces_, which internally hold some precious flags, the Adapter can distinguish the status of each item and performs actions on each item keeping synchronized the main list.
 <p>The ViewHolders receive the events from the users and allow or disallow an action depending the current situation with the ActionMode and the item selection status.
 <p>_Adapter_ and _ViewHolders_, have some configuration where the developer can customize the behaviors for the own use case.
 
-- [Setting up](./5.x-%7C-setting-up)<br/>
+- [Setting up](./5.x-%7C-Setting-Up)<br/>
 Short step-by-step for Adapter creation and initialization
 
-- [Item interfaces](./5.x-%7C-item-interfaces)<br/>
+- [Item interfaces](./5.x-%7C-Item-interfaces)<br/>
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder` `IAnimable`
 
-- [ViewHolders](./5.x-%7C-viewholders)<br/>
+- [ViewHolders](./5.x-%7C-ViewHolders)<br/>
 `FlexibleViewHolder` `ExpandableViewHolder` (coming soon)
 
 ###### More deep into the functionalities
 
-- [Selection modes](./5.x-%7C-selection-modes)<br/>
+- [Selection modes](./5.x-%7C-Selection-Modes)<br/>
 `IDLE` `SINGLE` `MULTI` (coming soon)
 
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)<br/>
