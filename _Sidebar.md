@@ -13,6 +13,7 @@
 - [Setting Up](./5.x-%7C-Setting-Up)
 - [Item interfaces](./5.x-%7C-Item-Interfaces)
 - [ViewHolders](./5.x-%7C-ViewHolders)
+- [Callbacks](./5.x-%7C-Callbacks)
 - [Extension example](./5.x-%7C-Extension-example)
 
 ###### Functionalities*
