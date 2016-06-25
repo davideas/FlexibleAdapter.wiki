@@ -33,4 +33,4 @@
 - [UndoHelper]
 - [AnimatorHelper]
 
-\* = Under revision!
+\* = _Under revision!_
