@@ -48,7 +48,7 @@ Pre-implemented `ItemTouchHelperCallback`
 A complex routine where the items are restored at the right positions, even if the data set is changed<br/>
 `UndoHelper` is recommended
 
-- [FastScroller](5.x-%7C-FastScroller)*<br/>
+- [FastScroller](5.x-%7C-FastScroller)<br/>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 
 - [Search Filter]<br/>
