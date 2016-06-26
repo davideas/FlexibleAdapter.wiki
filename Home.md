@@ -69,7 +69,7 @@ Simple item decoration that supports the Section gaps
 - [Utils](5.x-%7C-Utils)<br/>
 Highlight text and Dynamic background colors with ripple
 
-- [ActionModeHelper](5.x-%7C-ActionModeHelper)*<br/>
+- [ActionModeHelper](5.x-%7C-ActionModeHelper)<br/>
 It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
 
 - [UndoHelper](5.x-%7C-UndoHelper)*<br/>
