@@ -2,7 +2,7 @@
 
 #### The Flexible API
 
-- [5.0.0-b7](./5.0.0-b7-api) built on 2016.06.20 (coming soon!)
+- [5.0.0-b7] built on 2016.06.20 (coming soon!)
 
 #### Tutorial of the functionalities
 
