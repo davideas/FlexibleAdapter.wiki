@@ -1,7 +1,7 @@
 ##### [Home](./)
 
 ###### API 5.x
-- [API 5.0.0-b7](./5.0.0-b7-api)*
+- [API 5.0.0-b7]
 
 ###### The basics
 - [Library structure](./5.x-%7C-Library-structure)
