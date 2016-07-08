@@ -76,7 +76,7 @@ Highlight text and Dynamic background colors with ripple
 It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
 
 - [UndoHelper](5.x-%7C-UndoHelper)*<br/>
-The way how restoring deleted items it has been restructured
+A new way to restore deleted items
 
 - [AnimatorHelper]<br/>
 (Not yet analyzed)
