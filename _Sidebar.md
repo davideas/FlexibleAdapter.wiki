@@ -17,8 +17,9 @@
 - [Expandable methods]
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
 - [Restore deleted items]
-- [FastScroller](5.x-%7C-FastScroller)
 - [Search Filter]
+- [FastScroller](5.x-%7C-FastScroller)
+- [EndlessScroll / On Load More](5.x-%7C-OnLoadMore)*
 - [Adapter Animations]
 
 ###### Extensions
