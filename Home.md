@@ -26,7 +26,7 @@ Short step-by-step for Adapter creation and initialization
 - [Callbacks](./5.x-%7C-Callbacks)*<br/>
 Events generated from the Adapter and from the ViewHolders
 
-- [Extension example](./5.x-%7C-Extension-example)*<br/>
+- [Extension example]<br/>
 An example of a how _FlexibleAdapter_ can be extended and customized
 
 ###### More deep into the functionalities
@@ -50,6 +50,9 @@ A complex routine where the items are restored at the right positions, even if t
 
 - [FastScroller](5.x-%7C-FastScroller)<br/>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
+
+- [EndlessScroll / On Load More](5.x-%7C-OnLoadMore)*
+How to load more items automatically or by user choice
 
 - [Search Filter]<br/>
 Nicely animated effects
