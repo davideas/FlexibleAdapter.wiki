@@ -50,8 +50,8 @@ Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*<br/>
 How to load more items automatically or by user choice
 
-- [Search Filter]<br/>
-Nicely animated effects
+- [Search Filter](5.x-%7C-Search-Filter)*<br/>
+Asynchronous process with synchronization animations
 
 - [Adapter Animations]<br/>
 Fully customizable entry and scrolling animations<br/>
