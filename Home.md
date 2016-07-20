@@ -1,12 +1,8 @@
-### Welcome to the FlexibleAdapter Wiki
+# Welcome to the FlexibleAdapter Wiki
 
-#### The Flexible API
+### Tutorial of the functionalities
 
-- [5.0.0-b7] built on 2016.06.20 (coming soon!)
-
-#### Tutorial of the functionalities
-
-###### The basics
+#### The basics
 
 - [Library structure](./5.x-%7C-Library-structure)<br/>
 The library has been completely rebuilt, deeply optimized and classes refactored in order to have a multitude of functionalities inside an <u>unique library</u>, without the need to adapt the code from different and not compatible third libraries.
@@ -29,7 +25,7 @@ Events generated from the Adapter and from the ViewHolders
 - [Extension example]<br/>
 An example of a how _FlexibleAdapter_ can be extended and customized
 
-###### More deep into the functionalities
+#### More deep into the functionalities
 
 - [Selection modes](./5.x-%7C-Selection-Modes)<br/>
 `IDLE` `SINGLE` `MULTI`
@@ -61,7 +57,7 @@ Nicely animated effects
 Fully customizable entry and scrolling animations<br/>
 Coherent with normal item animations (coming soon)
 
-###### Extensions
+#### Extensions
 
 - [Smooth Layout Managers]<br/>
 Layout Managers that support Smooth scrolling
