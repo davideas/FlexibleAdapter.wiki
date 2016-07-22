@@ -1,8 +1,8 @@
 # Welcome to the FlexibleAdapter Wiki
 
-### Tutorial of the functionalities
+## Tutorial of the functionalities
 
-#### The basics
+### The basics
 
 - [Library structure](./5.x-%7C-Library-structure)<br/>
 The library has been completely rebuilt, deeply optimized and classes refactored in order to have a multitude of functionalities inside an <u>unique library</u>, without the need to adapt the code from different and not compatible third libraries.
@@ -25,7 +25,7 @@ Events generated from the Adapter and from the ViewHolders
 - [Extension example]<br/>
 An example of a how _FlexibleAdapter_ can be extended and customized
 
-#### More deep into the functionalities
+### More deep into the functionalities
 
 - [Selection modes](./5.x-%7C-Selection-Modes)<br/>
 `IDLE` `SINGLE` `MULTI`
@@ -50,7 +50,7 @@ Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*<br/>
 How to load more items automatically or by user choice
 
-- [Update Data Set](5.x-%7C-Update-Data-Set)*<br/>
+- [Update Data Set](5.x-%7C-Update-Data-Set)<br/>
 How to update the data set when a new list is fetched
 
 - [Search Filter](5.x-%7C-Search-Filter)*<br/>
@@ -60,7 +60,7 @@ Asynchronous process with synchronization animations
 Fully customizable entry and scrolling animations<br/>
 Coherent with normal item animations (coming soon)
 
-#### Extensions
+### Extensions
 
 - [Smooth Layout Managers]<br/>
 Layout Managers that support Smooth scrolling
