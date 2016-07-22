@@ -80,6 +80,9 @@ A new way to restore deleted items
 - [AnimatorHelper]<br/>
 (Not yet analyzed)
 
+- [Payload]<br/>
+Predefined events in an Enumeration
+
 \* = _Under revision!_
 
 _<div align="right">[Start the Tutorial >](./5.x-%7C-library-structure)</div>_
