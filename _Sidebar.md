@@ -27,5 +27,6 @@
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
 - [UndoHelper](5.x-%7C-UndoHelper)*
 - [AnimatorHelper]
+- [Payload]
 
 \* = _Under revision!_
