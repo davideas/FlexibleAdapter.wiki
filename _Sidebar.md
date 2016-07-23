@@ -15,7 +15,7 @@
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
 - [Restore deleted items]
 - [Update Data Set](5.x-%7C-Update-Data-Set)
-- [Search Filter](5.x-%7C-Search-Filter)*
+- [Search Filter](5.x-%7C-Search-Filter)
 - [FastScroller](5.x-%7C-FastScroller)
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*
 - [Adapter Animations]
