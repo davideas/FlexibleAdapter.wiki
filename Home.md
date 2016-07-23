@@ -53,7 +53,7 @@ How to load more items automatically or by user choice
 - [Update Data Set](5.x-%7C-Update-Data-Set)<br/>
 How to update the data set when a new list is fetched
 
-- [Search Filter](5.x-%7C-Search-Filter)*<br/>
+- [Search Filter](5.x-%7C-Search-Filter)<br/>
 Asynchronous process with synchronization animations
 
 - [Adapter Animations]<br/>
