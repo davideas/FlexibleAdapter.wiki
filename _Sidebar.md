@@ -21,7 +21,7 @@
 - [Adapter Animations]
 
 ###### Extensions
-- [Smooth Layout Managers]
+- [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
 - [Divider Item Decoration]
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
