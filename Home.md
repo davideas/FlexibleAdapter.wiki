@@ -64,7 +64,7 @@ Coherent with normal item animations (coming soon)
 
 ### Extensions
 
-- [Smooth Layout Managers]<br/>
+- [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br/>
 Layout Managers that support Smooth scrolling
 
 - [Divider Item Decoration]<br/>
