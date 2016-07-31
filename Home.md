@@ -1,7 +1,7 @@
 # Welcome to the FlexibleAdapter Wiki
 
 The library has been completely rebuilt, deeply optimized and classes refactored in order to have a multitude of functionalities inside an <u>unique library</u>, without the need to adapt the code from different and not compatible third libraries.
-<p>Thanks to the new concept of _item interfaces_, which internally hold some precious flags, the Adapter can distinguish the status of each item and performs actions on each item keeping synchronized the main list.
+<p>Thanks to the new concept of _item interfaces_, which internally hold some precious flags, the Adapter can distinguish the status of each item and performs actions on them keeping synchronized the main list.
 <p>The ViewHolders receive the events from the users and allow or disallow an action depending the current situation with the ActionMode and the item selection status.
 <p>_Adapter_ and _ViewHolders_, have some configuration where the developer can customize the behaviors for the own use case.
 
