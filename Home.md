@@ -86,9 +86,9 @@ Predefined events in an Enumeration
 
 ### Demo App
 
-- [`MainActivity and Fragments`](5.x-%7C-Demo-App)<br/>
+- [MainActivity and Fragments](5.x-%7C-Demo-App)<br/>
 How the demo app is organized
 
-\* = _Under revision!_
+<br/>\* = _Under revision!_
 
 _<div align="right">[Start the Tutorial >](./5.x-%7C-library-structure)</div>_
