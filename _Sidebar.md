@@ -29,4 +29,8 @@
 - [AnimatorHelper]
 - [Payload]
 
+###### Demo App
+
+- [MainActivity &amp; Fragments](5.x-%7C-Demo-App)
+
 \* = _Under revision!_
