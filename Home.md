@@ -43,8 +43,7 @@ Discover the functionalities around the expandable item that have been implement
 Pre-implemented `ItemTouchHelperCallback`
 
 - [Restore deleted items]<br/>
-A complex routine where the items are restored at the right positions, even if the data set is changed<br/>
-`UndoHelper` is recommended
+A complex routine where the items are restored at the right positions, even if the data set is changed. `UndoHelper` is recommended
 
 - [FastScroller](5.x-%7C-FastScroller)<br/>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
@@ -84,6 +83,11 @@ A new way to restore deleted items
 
 - [Payload]<br/>
 Predefined events in an Enumeration
+
+### Demo App
+
+- [`MainActivity and Fragments`](5.x-%7C-Demo-App)<br/>
+How the demo app is organized
 
 \* = _Under revision!_
 
