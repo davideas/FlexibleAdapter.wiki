@@ -86,7 +86,7 @@ Predefined events in an Enumeration
 
 ### Demo App
 
-- [MainActivity and Fragments](5.x-%7C-Demo-App)<br/>
+- [MainActivity & Fragments](5.x-%7C-Demo-App)<br/>
 How the demo app is organized
 
 <br/>\* = _Under revision!_
