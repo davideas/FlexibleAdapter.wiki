@@ -1,1 +1,1 @@
-_Check the code in the example App for more detailed features**!!!**_
+_Check the code in the Demo App for more detailed features**!!!**_
