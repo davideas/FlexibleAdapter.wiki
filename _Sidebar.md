@@ -18,7 +18,7 @@
 - [Search Filter](5.x-%7C-Search-Filter)
 - [FastScroller](5.x-%7C-FastScroller)
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*
-- [Adapter Animations]
+- [Adapter Animations](5.x-%7C-Adapter-Animations)
 
 ###### Extensions
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
