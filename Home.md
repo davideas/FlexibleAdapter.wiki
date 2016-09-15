@@ -57,9 +57,9 @@ How to update the data set when a new list is fetched
 - [Search Filter](5.x-%7C-Search-Filter)<br/>
 Asynchronous process with synchronization animations
 
-- [Adapter Animations]<br/>
+- [Adapter Animations](5.x-%7C-Adapter-Animations)<br/>
 Fully customizable entry and scrolling animations<br/>
-Coherent with normal item animations (coming soon)
+Coherent with scrolling animations
 
 ### Extensions
 
@@ -78,8 +78,8 @@ It's now very easy to add the `ActionMode` and manage multiple selections with _
 - [UndoHelper](5.x-%7C-UndoHelper)*<br/>
 A new way to restore deleted items
 
-- [AnimatorHelper]<br/>
-(Not yet analyzed)
+- [AnimatorHelper](5.x-%7C-AnimatorHelper)<br/>
+Simplify the way to add animators for scroll animations
 
 - [Payload]<br/>
 Predefined events in an Enumeration
