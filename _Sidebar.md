@@ -26,7 +26,7 @@
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
 - [UndoHelper](5.x-%7C-UndoHelper)*
-- [AnimatorHelper]
+- [AnimatorHelper](5.x-%7C-AnimatorHelper)
 - [Payload]
 
 ###### Demo App
