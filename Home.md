@@ -16,7 +16,7 @@ Classes and package organization
 Short step-by-step for Adapter creation and initialization
 
 - [Item interfaces](./5.x-%7C-Item-interfaces)<br/>
-`IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder` `IAnimable`
+`IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder`
 
 - [ViewHolders](./5.x-%7C-ViewHolders)*<br/>
 `FlexibleViewHolder` `ExpandableViewHolder`
