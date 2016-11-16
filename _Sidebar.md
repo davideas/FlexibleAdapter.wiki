@@ -6,7 +6,7 @@
 - [Item interfaces](./5.x-%7C-Item-Interfaces)
 - [ViewHolders](./5.x-%7C-ViewHolders)*
 - [Callbacks](./5.x-%7C-Callbacks)*
-- [Extension example]
+- [Extending the Adapter](./5.x-%7C-Extending-the-Adapter)*
 
 ###### Functionalities
 - [Selection modes](./5.x-%7C-Selection-Modes)
