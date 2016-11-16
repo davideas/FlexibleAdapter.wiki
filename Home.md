@@ -15,7 +15,10 @@ Classes and package organization
 - [Setting up](./5.x-%7C-Setting-Up)<br/>
 Short step-by-step for Adapter creation and initialization
 
-- [Item interfaces](./5.x-%7C-Item-interfaces)<br/>
+- [Setting up advanced](./5.x-%7C-Setting-Up-Advanced)*<br/>
+More advanced configuration and how _FlexibleAdapter_ can be extended and customized
+
+- [Item interfaces](./5.x-%7C-Item-Interfaces)<br/>
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder`
 
 - [ViewHolders](./5.x-%7C-ViewHolders)*<br/>
@@ -23,9 +26,6 @@ Short step-by-step for Adapter creation and initialization
 
 - [Callbacks](./5.x-%7C-Callbacks)*<br/>
 Events generated from the Adapter and from the ViewHolders
-
-- [Extending the Adapter](./5.x-%7C-Extending-the-Adapter)*<br/>
-How _FlexibleAdapter_ can be extended and customized
 
 ### More deep into the functionalities
 
