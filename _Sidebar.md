@@ -3,10 +3,10 @@
 ###### The basics
 - [Library structure](./5.x-%7C-Library-structure)
 - [Setting Up](./5.x-%7C-Setting-Up)
+- [Setting Up (advanced)](./5.x-%7C-Setting-Up-Advanced)*
 - [Item interfaces](./5.x-%7C-Item-Interfaces)
 - [ViewHolders](./5.x-%7C-ViewHolders)*
 - [Callbacks](./5.x-%7C-Callbacks)*
-- [Extending the Adapter](./5.x-%7C-Extending-the-Adapter)*
 
 ###### Functionalities
 - [Selection modes](./5.x-%7C-Selection-Modes)
