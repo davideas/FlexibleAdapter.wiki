@@ -12,10 +12,10 @@ The library has been completely rebuilt, deeply optimized and classes refactored
 - [Library structure](./5.x-%7C-Library-structure)<br/>
 Classes and package organization
 
-- [Setting up](./5.x-%7C-Setting-Up)<br/>
+- [Setting Up](./5.x-%7C-Setting-Up)<br/>
 Short step-by-step for Adapter creation and initialization
 
-- [Setting up advanced](./5.x-%7C-Setting-Up-Advanced)*<br/>
+- [Setting Up advanced](./5.x-%7C-Setting-Up-Advanced)*<br/>
 More advanced configuration and how _FlexibleAdapter_ can be extended and customized
 
 - [Item interfaces](./5.x-%7C-Item-Interfaces)<br/>
