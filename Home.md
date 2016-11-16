@@ -24,8 +24,8 @@ Short step-by-step for Adapter creation and initialization
 - [Callbacks](./5.x-%7C-Callbacks)*<br/>
 Events generated from the Adapter and from the ViewHolders
 
-- [Extension example]<br/>
-An example of a how _FlexibleAdapter_ can be extended and customized
+- - [Extending the Adapter](./5.x-%7C-Extending-the-Adapter)*<br/>
+How _FlexibleAdapter_ can be extended and customized
 
 ### More deep into the functionalities
 
