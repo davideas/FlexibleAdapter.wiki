@@ -29,7 +29,7 @@ Events generated from the Adapter and from the ViewHolders
 
 ### More deep into the functionalities
 
-- [Selection Modes](./5.x-%7C-Selection-Modes)<br/>
+- [Selection modes](./5.x-%7C-Selection-Modes)<br/>
 `IDLE` `SINGLE` `MULTI`
 
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)<br/>
