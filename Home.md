@@ -9,7 +9,7 @@ The library has been completely rebuilt, deeply optimized and classes refactored
 
 ### The basics
 
-- [Library structure](./5.x-%7C-Library-structure)<br/>
+- [Library structure](./5.x-%7C-Library-Structure)<br/>
 Classes and package organization
 
 - [Setting Up](./5.x-%7C-Setting-Up)<br/>
@@ -29,7 +29,7 @@ Events generated from the Adapter and from the ViewHolders
 
 ### More deep into the functionalities
 
-- [Selection modes](./5.x-%7C-Selection-Modes)<br/>
+- [Selection Modes](./5.x-%7C-Selection-Modes)<br/>
 `IDLE` `SINGLE` `MULTI`
 
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)<br/>
