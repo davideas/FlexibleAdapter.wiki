@@ -15,7 +15,7 @@ Classes and package organization
 - [Setting Up](./5.x-%7C-Setting-Up)<br/>
 Short step-by-step for Adapter creation and initialization
 
-- [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)*<br/>
+- [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)<br/>
 More advanced configuration and how _FlexibleAdapter_ can be extended and customized
 
 - [Item interfaces](./5.x-%7C-Item-Interfaces)<br/>
