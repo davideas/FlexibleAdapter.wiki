@@ -1,15 +1,15 @@
 ##### [Home](./)
 
 ###### The basics
-- [Library structure](./5.x-%7C-Library-structure)
+- [Library Structure](./5.x-%7C-Library-Structure)
 - [Setting Up](./5.x-%7C-Setting-Up)
 - [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)
-- [Item interfaces](./5.x-%7C-Item-Interfaces)
+- [Item Interfaces](./5.x-%7C-Item-Interfaces)
 - [ViewHolders](./5.x-%7C-ViewHolders)*
 - [Callbacks](./5.x-%7C-Callbacks)*
 
 ###### Functionalities
-- [Selection modes](./5.x-%7C-Selection-Modes)
+- [Selection Modes](./5.x-%7C-Selection-Modes)
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)
 - [Expandable methods]
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
