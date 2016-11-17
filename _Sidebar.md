@@ -5,7 +5,7 @@
 - [Setting Up](./5.x-%7C-Setting-Up)
 - [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)
 - [Item interfaces](./5.x-%7C-Item-Interfaces)
-- [ViewHolders](./5.x-%7C-ViewHolders)*
+- [ViewHolders](./5.x-%7C-ViewHolders)
 - [Callbacks](./5.x-%7C-Callbacks)*
 
 ###### Functionalities
