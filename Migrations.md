@@ -28,8 +28,8 @@ setStickyHeaders(boolean sticky, ViewGroup stickyContainer);
 getStickyHeaderElevation();
 setStickyHeaderElevation(float stickyElevation);
 ```
-- Reduced XML **Configuration** for sticky headers: Now we can remove the import of the mini layout from ours XMLs: The sticky_header_layout is generated at runtime, this is particularly useful in ViewPager use case. A custom layout can still be added.
-However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sticky headers: Refresh Circle and FastScroller views need to stay on the top of the sticky header, the wrapping resolves that issue:
+- Reduced XML **Configuration** for sticky headers: Now we can remove the import of the mini layout from ours XMLs: The `sticky_header_layout` is generated at runtime, this is particularly useful in ViewPager use case. A custom layout can still be added.
+However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sticky headers: _Refresh Circle_ and _FastScroller_ views need to stay on the top of the sticky header, the wrapping resolves that issue:
 ``` xml
 <!-- SwipeRefreshLayout is optional.
      And if you need to drag items, this layout must be disabled! -->
