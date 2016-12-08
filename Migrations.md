@@ -9,19 +9,20 @@ This pre-release brings:
   - The progressItem is now a scrollable footer.
   - A new callback in the listener: `noMoreLoad(int newItemsSize)`,
   - The `onLoadMore` callback has now 2 new parameters `(int lastPosition, int currentPage)`. The old method has been removed already!
-- Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline, for an accurate migration -> read issue [#200](../issues/200).
+- _OnUpdateListener_: The parameter "size" now represents ONLY the main items count. Scrollable Headers and Footers are not counted if present.
+- Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline. For an accurate migration -> read issue [#200](../issues/200).
 ``` java
 // Deprecated
 enableStickyHeader();
 disableStickyHeaders();
 getStickySectionHeadersHolder();
 getStickyHeaderContainer();
+setStickyHeaderContainer(ViewGroup stickyContainer);
 // New
 setStickyHeaders(boolean sticky);
 setStickyHeaders(boolean sticky, ViewGroup stickyContainer);
-setStickyHeaderContainer(ViewGroup stickyContainer);
 ```
-- **Elevation on headers** is back! Sticky Header elevation is taken from the header item elevation. If not configured in the layout, then, you have 2 new methods to obtain: header item flat, sticky header elevated.
+- **Elevation on headers** is back! Sticky Header elevation is taken from the header item elevation (that is now visible again). If elevation on the item is not configured in the layout, then you have 2 new methods to obtain: _header item flat + sticky header elevated_.
 ``` java
 getStickyHeaderElevation();
 setStickyHeaderElevation(float stickyElevation);
@@ -58,4 +59,4 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 
 </android.support.v4.widget.SwipeRefreshLayout>
 ```
-- Fixes and more detailed changes can be read in [rc1 pre-release page](../releases/tag/5.0.0-rc1).
+- Fixes and others changes can be read in [rc1 pre-release page](../releases/tag/5.0.0-rc1).
