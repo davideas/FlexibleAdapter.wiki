@@ -22,8 +22,8 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 	android:enabled="true/false">
 
 	<!-- This FrameLayout is still mandatory ONLY IF sticky header is enabled. This
-		layout will help display the Refresh circle AND the FastScroll on
-		the top of sticky_header_layout. -->
+		 layout will help display the Refresh circle AND the FastScroll on the
+		 top of sticky_header_layout. -->
 	<FrameLayout
 		android:layout_width="match_parent"
 		android:layout_height="match_parent">
@@ -35,7 +35,7 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 			tools:listitem="@layout/recycler_expandable_item"/>
 
 		<!-- NOT NEEDED ANYMORE!! This layout is generated at runtime when
-			sticky are enabled. So you can safely remove it. -->
+			 sticky are enabled. So you can safely remove it. -->
 		<!--<include layout="@layout/sticky_header_layout"/>-->
 
 	</FrameLayout>
