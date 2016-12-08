@@ -9,7 +9,7 @@ This pre-release brings:
   - The progressItem is now a scrollable footer.
   - A new callback in the listener: `noMoreLoad(int newItemsSize)`,
   - The `onLoadMore` callback has now 2 new parameters `(int lastPosition, int currentPage)`. The old method has been removed already!
-- _OnUpdateListener_: The parameter "size" now represents ONLY the main items count. Scrollable Headers and Footers are not counted if present.
+- **OnUpdateListener**: The parameter "size" now represents ONLY the main items count. Scrollable Headers and Footers are not counted if present.
 - Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline. For an accurate migration -> read issue [#200](../issues/200).
 ``` java
 // Deprecated
@@ -18,6 +18,7 @@ disableStickyHeaders();
 getStickySectionHeadersHolder();
 getStickyHeaderContainer();
 setStickyHeaderContainer(ViewGroup stickyContainer);
+
 // New
 setStickyHeaders(boolean sticky);
 setStickyHeaders(boolean sticky, ViewGroup stickyContainer);
