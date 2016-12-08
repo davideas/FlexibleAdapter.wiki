@@ -32,7 +32,7 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 			android:id="@+id/recycler_view"
 			android:layout_width="match_parent"
 			android:layout_height="match_parent"
-			tools:listitem="@layout/recycler_expandable_item"/>
+			tools:listitem="@layout/recycler_adapter_item"/>
 
 		<!-- NOT NEEDED ANYMORE!! This layout is generated at runtime when
 			 sticky are enabled. So you can safely remove it. -->
