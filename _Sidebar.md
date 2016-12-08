@@ -7,10 +7,12 @@
 - [Item interfaces](./5.x-%7C-Item-Interfaces)
 - [ViewHolders](./5.x-%7C-ViewHolders)
 - [Callbacks](./5.x-%7C-Callbacks)*
+- _[Migrations](./Migrations)*_
 
 ###### Functionalities
 - [Selection modes](./5.x-%7C-Selection-Modes)
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)
+- [Scrollable Headers and Footers]
 - [Expandable methods]
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
 - [Restore deleted items]
