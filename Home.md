@@ -39,8 +39,8 @@ If you early adopted a beta version and want to upgrade to the most recent relea
 The most searched functionality<br/>
 Here 2 use cases are presented to create sections with _clickable sticky_ headers
 
-- [Scrollable Headers and Footers]<br/>
-Special items that lays at first and last positions, but scroll along with main items
+- [Scrollable Headers and Footers](5.x-%7C-Scrollable-Headers-and-Footers)<br/>
+Special items that lay at first and last positions, but scroll along with main items
 
 - [Expandable methods]<br/>
 Discover the functionalities around the expandable item that have been implemented
