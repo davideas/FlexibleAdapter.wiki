@@ -11,7 +11,7 @@
 
 ### Refactoring and Deprecation
 - **OnUpdateListener** size: The parameter "size" now represents ONLY the main items count. Scrollable Headers and Footers are **not** counted if present.
-- Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline. For an accurate migration -> read issue [#200](../issues/200).
+- Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline. **For an accurate migration -> read issue [#200](../issues/200)**.
 ``` java
 // Deprecated
 enableStickyHeader();
