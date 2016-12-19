@@ -23,10 +23,11 @@ setStickyHeaderContainer(ViewGroup stickyContainer);
 
 // New
 setStickyHeaders(boolean sticky);
+// A custom layout can still be added
 setStickyHeaders(boolean sticky, ViewGroup stickyContainer);
 ```
 ### Changes on Sticky Headers configuration
-- Reduced XML **Configuration** for sticky headers: Now we can remove the `<include>` of the mini layout from ours XMLs: The `sticky_header_layout` is generated at runtime, this is particularly useful in ViewPager use case. A custom layout can still be added.
+- Reduced XML **Configuration** for sticky headers: Now we can remove the `<include>` of the mini layout from ours XMLs: The `sticky_header_layout` is generated at runtime, this is particularly useful in _ViewPager_ use case or with multiple instances of the Adapter.
 However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sticky headers: _Refresh Circle_ and _FastScroller_ views need to stay on the top of the sticky header, the wrapping resolves that issue:
 ``` xml
 <!-- SwipeRefreshLayout is optional.
@@ -58,7 +59,7 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 </android.support.v4.widget.SwipeRefreshLayout>
 ```
 
-- **Elevation on headers** is back! Now, it is super easy to add the elevation to the header item, the value is taken from the header item layout:
+- **Transparent header and Elevation on header**. Now, it is super easy to add the tranparency and elevation to the header item, the values are taken from the header item layout:
 ``` xml
 <RelativeLayout	xmlns:android="http://schemas.android.com/apk/res/android"
 	android:layout_width="match_parent"
