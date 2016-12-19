@@ -1,4 +1,4 @@
-###### [From any 5.0.0 beta --> 5.0.0 release candidate 1](#to-rc1)
+- [From any 5.0.0 beta --> 5.0.0 release candidate 1](#to-rc1)
 
 ***
 
@@ -58,7 +58,7 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 </android.support.v4.widget.SwipeRefreshLayout>
 ```
 
-- **Elevation on headers** is back! Now, it is super easy to add the elevation to the header item: the value is taken from the header item layout:
+- **Elevation on headers** is back! Now, it is super easy to add the elevation to the header item, the value is taken from the header item layout:
 ``` xml
 <RelativeLayout	xmlns:android="http://schemas.android.com/apk/res/android"
 	android:layout_width="match_parent"
@@ -79,7 +79,7 @@ setStickyHeaderElevation(float stickyElevation);
 - _Double background_ not visible anymore on header swapping, if transparency is set.
 
 ### Changes on `selectAll()` and `clearSelection()`
-No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` methods: This means **no more item binding**, now bound _selectable_ ViewHolders will have the `StateListDrawable` background switching status (activated/normal) when I invoke `FlexibleViewHolder.toggleSelection()`, so that, all inner views can complete animations with no interruptions.
+No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` methods: This means **no more item binding**, now bound _selectable_ ViewHolders will have the `StateListDrawable` background switching status (activated/normal) when I internally invoke `FlexibleViewHolder.toggleSelection()`, so that, all inner views can complete animations with no interruptions.
 
 > **Note:**
 - The cached ViewHolders are removed when they are recycled by the RecyclerView.
