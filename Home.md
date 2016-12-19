@@ -27,7 +27,7 @@ More advanced configuration and how _FlexibleAdapter_ can be extended and custom
 - [Callbacks](./5.x-%7C-Callbacks)*<br/>
 Events generated from the Adapter and from the ViewHolders
 
-- _[Migrations](./Migrations)*_<br/>
+- _[Migrations](./Migrations)_<br/>
 If you early adopted a beta version and want to upgrade to the most recent release
 
 ### More deep into the functionalities
