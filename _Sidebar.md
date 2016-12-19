@@ -7,7 +7,7 @@
 - [Item interfaces](./5.x-%7C-Item-Interfaces)
 - [ViewHolders](./5.x-%7C-ViewHolders)
 - [Callbacks](./5.x-%7C-Callbacks)*
-- _[Migrations](./Migrations)*_
+- _[Migrations](./Migrations)_
 
 ###### Functionalities
 - [Selection modes](./5.x-%7C-Selection-Modes)
