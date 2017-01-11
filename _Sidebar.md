@@ -27,7 +27,7 @@
 - [Divider Item Decoration]
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
-- [UndoHelper](5.x-%7C-UndoHelper)*
+- [UndoHelper]
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)
 - [Payload](5.x-%7C-Payload)
 
