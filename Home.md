@@ -54,8 +54,8 @@ A complex routine where the items are restored at the right positions, even if t
 - [FastScroller](5.x-%7C-FastScroller)<br/>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 
-- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*<br/>
-How to load more items automatically or by user choice
+- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)<br/>
+How to load more items automatically (with custom limits) or by user choice
 
 - [Update Data Set](5.x-%7C-Update-Data-Set)<br/>
 How to update the data set when a new list is fetched
