@@ -5,9 +5,10 @@
 # To rc1
 ### A new big feature: [**Scrollable Headers** and **Footers**](./5.x-%7C-Scrollable-Headers-and-Footers).
 ### A new [**EndlessScrolling / LoadingMore**](./5.x-%7C-On-Load-More):
-  - The progressItem is now a scrollable footer.
+  - 2 new properties `EndlessTargetCount` & `EndlessPageSize` to automatic disable the endless feature and to automatic display a message by updating the content of progressItem when the new `noMoreLoad()` method is invoked.
   - A new callback in the listener: `noMoreLoad(int newItemsSize)`,
   - The `onLoadMore` callback has now 2 new parameters `(int lastPosition, int currentPage)`. The old method has been removed already!
+  - The progressItem is now a scrollable footer.
 
 ### Refactoring and Deprecation
 - **OnUpdateListener** size: The parameter "size" now represents ONLY the main items count. Scrollable Headers and Footers are **not** counted if present.
