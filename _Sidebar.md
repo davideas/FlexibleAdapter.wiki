@@ -19,7 +19,7 @@
 - [Update Data Set](5.x-%7C-Update-Data-Set)
 - [Search Filter](5.x-%7C-Search-Filter)
 - [FastScroller](5.x-%7C-FastScroller)
-- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*
+- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)
 - [Adapter Animations](5.x-%7C-Adapter-Animations)
 
 ###### Extensions
@@ -27,7 +27,7 @@
 - [Divider Item Decoration]
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
-- [UndoHelper](5.x-%7C-UndoHelper)
+- [UndoHelper](5.x-%7C-UndoHelper)*
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)
 - [Payload]
 
