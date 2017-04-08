@@ -5,7 +5,7 @@
 
 # Current snapshot (future rc2)
 
-### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller).
+### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller) (new wiki page available soon!).
 When set, by default it auto-hides. It is now independent from FlexibleAdapter (use of a delegate).
 ### List copy is made inside(!):
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
