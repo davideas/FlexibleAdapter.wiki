@@ -14,6 +14,10 @@ Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _st
 - `updateDataSet()` and `filterItems()` have hidden items (headers & expanded items) inserted before applying the features, so they won't get notified for removing and adding same items, but only for updating. This will improve performance avoiding useless notifications.
 - You can choose if an item will be rebound or not: `shouldNotifyChange(IFlexible newItem)` has been added to `IFlexible` interface, enabled by default, override to change behaviour.
 
+### Details of changes:
+[Snapshots and Pre-Releases for FlexibleAdapter v5.0.0](https://github.com/davideas/FlexibleAdapter/issues/39#issuecomment-280097470)
+
+
 ---
 
 # To rc1
