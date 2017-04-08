@@ -1,6 +1,22 @@
+- [From 5.0.0 release candidate 1 --> 5.0.0 release candidate 2](#current-snapshot-future-rc2)
 - [From any 5.0.0 beta --> 5.0.0 release candidate 1](#to-rc1)
 
 ***
+
+# Current snapshot (future rc2)
+
+### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller).
+When set, by default it auto-hides. It is now independent from FlexibleAdapter (use of a delegate).
+### List copy is made inside(!):
+Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
+### Important changes on methods:
+- `onPostUpdate()` and `onPostFilter()` now require to call `super()` otherwise the emptyView won't get notified!
+- `updateDataSet()` and `filterItems()` have hidden items (headers & expanded items) inserted before applying the features, so they won't get notified for removing and adding same items, but only for updating. This will improve performance avoiding useless notifications.
+- You can choose if an item will be rebound or not: `shouldNotifyChange(IFlexible newItem)` has been added to `IFlexible` interface, enabled by default, override to change behaviour.
+
+### Fixes and others changes can be read in [rc2 pre-release page].
+
+---
 
 # To rc1
 ### A new big feature: [**Scrollable Headers** and **Footers**](./5.x-%7C-Scrollable-Headers-and-Footers).
