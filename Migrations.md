@@ -12,6 +12,10 @@ More details in issue [#34](https://github.com/davideas/FlexibleAdapter/issues/3
 If activated with `setTopEndless()`, items can only be inserted at the top of the list, top endless is complementary to the bottom endless.
 ### List copy is made inside(!):
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
+### Removed use case of Undo in combination with Filter:
+_Starting_ or _resetting_ the Filter will immediately commit the deletion and will empty the bin of the deleted items. More precisely the next sequences of use cases are removed from the library.
+- Delete items > Start filter > Undo > Items were restored at the right positions and already filtered.
+- Start filter > Delete items > Resetting the filter > Undo > Items were restored at their original position
 ### Important changes on methods:
 - `onPostUpdate()` and `onPostFilter()` now require to call `super()` otherwise the emptyView won't get notified!
 - `updateDataSet()` and `filterItems()` have hidden items (headers & expanded items) inserted before applying the features, so they won't get notified for removing and adding same items, but only for updating. This will improve performance avoiding useless notifications.
