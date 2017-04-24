@@ -8,22 +8,47 @@
 ### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller) _(new wiki page available soon!)_.
 When set, by default it auto-hides. It is now independent from FlexibleAdapter (use of a delegate).
 More details in issue [#34](https://github.com/davideas/FlexibleAdapter/issues/34).
+
 ### Endless scrolling in both directions.
 If activated with `setTopEndless()`, items can only be inserted at the top of the list, top endless is complementary to the bottom endless.
+
+### Support of third LayoutManagers.
+You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager`. and assign it to the `RecyclerView` as usual.
+
 ### List copy is made inside(!):
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
+
+### Get rid of _Method B_ to create and bind ViewHolders.
+_Method B_ is the classic way to implement the Adapter by overriding `onCreateViewHolder()` & `onBindViewHolder()`. Those methods will be now declared `final`, because _Method A_ will be the new standard.
+
+From now on, we will use only _Method A_: we will delegate the previous operations to the item interfaces.
+Item interfaces will now mandatory implement the following methods:
+
+- `getLayoutRes()`
+- `createViewHolder()`
+- `bindViewHolder()`
+
 ### Removed use case of Undo in combination with Filter:
 _Starting_ or _resetting_ the Filter will immediately commit the deletion and will empty the bin of the deleted items. More precisely the next sequences of use cases are removed from the library.
 - Delete items > Start filter > Undo > Items were restored at the right positions and already filtered.
-- Start filter > Delete items > Resetting the filter > Undo > Items were restored at their original position
+- Start filter > Delete items > Resetting the filter > Undo > Items were restored at their original position.
+
+Expected use cases / behaviours:
+- Delete items with Undo > Start filter > Commit is triggered > Filter is applied.
+- Start filter > Delete items with Undo > Undo > Items are restored at the filtered positions.
+- Start filter > Delete items with Undo > Change filter again > Commit is triggered > New Filter is applied.
+
 ### Important changes on methods:
 - `onPostUpdate()` and `onPostFilter()` now require to call `super()` otherwise the emptyView won't get notified!
 - `updateDataSet()` and `filterItems()` have hidden items (headers & expanded items) inserted before applying the features, so they won't get notified for removing and adding same items, but only for updating. This will improve performance avoiding useless notifications.
 - You can choose if an item will be rebound or not: `shouldNotifyChange(IFlexible newItem)` has been added to `IFlexible` interface, enabled by default, override to change behaviour.
 
-### Details of changes:
-[Snapshots and Pre-Releases for FlexibleAdapter v5.0.0](https://github.com/davideas/FlexibleAdapter/issues/39#issuecomment-280097470)
+### Important changes on classes:
+- Renamed `DividerItemDecoration` to `FlexibleItemDecoration`.
+- Renamed `Utils` to `FlexibleUtils`.
 
+### Details of changes and fixes:
+[Snapshots and Pre-Releases for FlexibleAdapter v5.0.0](https://github.com/davideas/FlexibleAdapter/issues/39#issuecomment-280097470)
 
 ---
 
