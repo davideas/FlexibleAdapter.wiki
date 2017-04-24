@@ -13,7 +13,7 @@ More details in issue [#34](https://github.com/davideas/FlexibleAdapter/issues/3
 If activated with `setTopEndless()`, items can only be inserted at the top of the list, top endless is complementary to the bottom endless.
 
 ### Support of third LayoutManagers
-You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager`. and assign it to the `RecyclerView` as usual.
+You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager` and assign it to the `RecyclerView` as usual.
 
 ### List copy is made inside(!)
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
