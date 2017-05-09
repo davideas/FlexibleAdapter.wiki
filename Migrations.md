@@ -15,10 +15,10 @@ If activated with `setTopEndless()`, items can only be inserted at the top of th
 ### Support of third LayoutManagers
 You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager` and assign it to the `RecyclerView` as usual.
 
-### List copy is made inside(!)
+### (!) List copy is made inside
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
 
-### Get rid of _Method B_ to create and bind ViewHolders(!)
+### (!) Get rid of _Method B_ to create and bind ViewHolders
 _Method B_ is the classic way to implement the Adapter by overriding `onCreateViewHolder()` & `onBindViewHolder()`. Those methods will be now declared `final`, because _Method A_ will be the new standard.
 
 From now on, we will use only _Method A_: we will delegate the previous operations to the item interfaces.
@@ -33,17 +33,17 @@ _Starting_ or _resetting_ the Filter will immediately commit the deletion and wi
 - Delete items > Start filter > Undo > Items were restored at the right positions and already filtered.
 - Start filter > Delete items > Resetting the filter > Undo > Items were restored at their original position.
 
-Expected use cases / behaviours:
+Expected use cases / behaviors:
 - Delete items with Undo > Start filter > Commit is triggered > Filter is applied.
 - Start filter > Delete items with Undo > Undo > Items are restored at the filtered positions.
 - Start filter > Delete items with Undo > Change filter again > Commit is triggered > New Filter is applied.
 
-### Important changes on methods:
+### (!) Important changes on methods:
 - `onPostUpdate()` and `onPostFilter()` now require to call `super()` otherwise the emptyView won't get notified!
 - `updateDataSet()` and `filterItems()` have hidden items (headers & expanded items) inserted before applying the features, so they won't get notified for removing and adding same items, but only for updating. This will improve performance avoiding useless notifications.
 - You can choose if an item will be rebound or not: `shouldNotifyChange(IFlexible newItem)` has been added to `IFlexible` interface, enabled by default, override to change behaviour.
 
-### Important changes on classes:
+### (!) Important changes on classes:
 - Renamed `DividerItemDecoration` to `FlexibleItemDecoration`.
 - Renamed `Utils` to `FlexibleUtils`.
 
