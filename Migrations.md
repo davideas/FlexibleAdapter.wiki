@@ -60,7 +60,7 @@ Expected use cases / behaviors:
   - The `onLoadMore` callback has now 2 new parameters `(int lastPosition, int currentPage)`. The old method has been removed already!
   - The progressItem is now a scrollable footer.
 
-### Refactoring and Deprecation
+### (!) Refactoring and Deprecation
 - **OnUpdateListener** size: The parameter "size" now represents ONLY the main items count. Scrollable Headers and Footers are **not** counted if present.
 - Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline.<br/>
 **For an accurate migration -> read issue [#200](../issues/200)**.
@@ -78,7 +78,7 @@ setStickyHeaders(boolean sticky);
 // A custom layout can still be added
 setStickyHeaders(boolean sticky, ViewGroup stickyContainer);
 ```
-### Changes on Sticky Headers configuration
+### (!) Changes on Sticky Headers configuration
 - Reduced XML **Configuration** for sticky headers: Now we can remove the `<include>` of the mini layout from ours XMLs: The `sticky_header_layout` is generated at runtime, this is particularly useful in _ViewPager_ use case or with multiple instances of the Adapter.
 However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sticky headers: _Refresh Circle_ and _FastScroller_ views need to stay on the top of the sticky header, the wrapping resolves that issue:
 ``` xml
@@ -132,10 +132,10 @@ setStickyHeaderElevation(float stickyElevation);
 - _Double background_ not visible anymore on header swapping, if transparency is set.
 - _Fade animation_ on sticky header container, when sticky is enabled or disabled.
 
-### Changes on `selectAll()` and `clearSelection()`
+### (!) Changes on `selectAll()` and `clearSelection()`
 No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` methods: This means **no more item binding**!<br/>Now, bound _selectable_ ViewHolders will have the `StateListDrawable` background switching status (activated/normal) when I internally invoke `FlexibleViewHolder.toggleSelection()`, so that, all inner views can complete animations with no interruptions.
 
-> **Note:**
+> **Notes:**
 - The cached ViewHolders are removed when they are recycled by the RecyclerView.
 - The ViewHolders must extend `FlexibleViewHolder`, otherwise, item binding still occurs.
 
