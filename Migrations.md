@@ -46,7 +46,7 @@ Item interfaces will now mandatory implement the following methods:
 - Renamed `DividerItemDecoration` to `FlexibleItemDecoration`.
 - Renamed `Utils` to `FlexibleUtils`.
 
-### Removed use case of Undo in combination with Filter
+### ❕ Removed use case of Undo in combination with Filter
 _Starting_ or _resetting_ the Filter will immediately commit the deletion and will empty the bin of the deleted items. More precisely the next sequences of use cases are removed from the library.
 - Delete items > Start filter > Undo > Items were restored at the right positions and already filtered.
 - Start filter > Delete items > Resetting the filter > Undo > Items were restored at their original position.
