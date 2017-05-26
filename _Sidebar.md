@@ -23,7 +23,7 @@
 - [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*
 
 ###### Extensions
-- [Databinding](Extension-%7C-Databinding)*
+- [Databinding](Extensions-%7C-Databinding)*
 - [FastScroller](5.x-%7C-FastScroller)*
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
 - [Divider Item Decoration](5.x-%7C-Divider-Item-Decoration)*
