@@ -18,7 +18,7 @@
 - [Restore deleted items](5.x-%7C-Restore-deleted-items)*
 - [Update Data Set](5.x-%7C-Update-Data-Set)*
 - [Search Filter](5.x-%7C-Search-Filter)*
-- [EndlessScroll / On Load More*](5.x-%7C-On-Load-More)*
+- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*
 - [Adapter Animations](5.x-%7C-Adapter-Animations)
 - [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*
 
