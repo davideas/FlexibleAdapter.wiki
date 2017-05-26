@@ -24,7 +24,7 @@ More advanced configuration and how _FlexibleAdapter_ can be extended and custom
 - [Item interfaces](./5.x-%7C-Item-Interfaces)<br/>
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder`
 
-- [ViewHolders](./5.x-%7C-ViewHolders)<br/>
+- [ViewHolders](./5.x-%7C-ViewHolders)*<br/>
 `FlexibleViewHolder` `ExpandableViewHolder` `AnimatedViewHolder`
 
 - [Callbacks](./5.x-%7C-Callbacks)*<br/>
@@ -35,48 +35,54 @@ If you early adopted a beta version and want to upgrade to the most recent relea
 
 ### More deep into the functionalities
 
-- [Selection modes](./5.x-%7C-Selection-Modes)<br/>
+- [Update Data Set](5.x-%7C-Update-Data-Set)*<br/>
+How to update the data set when a new list is fetched
+
+- [Selection modes](./5.x-%7C-Selection-Modes)*<br/>
 `IDLE` `SINGLE` `MULTI`
 
-- [Headers and Sections](5.x-%7C-Headers-and-Sections)<br/>
+- [Headers and Sections](5.x-%7C-Headers-and-Sections)*<br/>
 The most searched functionality<br/>
 Here 2 use cases are presented to create sections with _clickable sticky_ headers
 
 - [Scrollable Headers and Footers](5.x-%7C-Scrollable-Headers-and-Footers)<br/>
 Special items that lay at first and last positions, but scroll along with main items
 
-- [Expandable methods]<br/>
+- [Expandable methods](5.x-%7C-Expandable-methods)*<br/>
 Discover the functionalities around the expandable item that have been implemented
 
-- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)<br/>
+- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*<br/>
 Pre-implemented `ItemTouchHelperCallback`
 
-- [Restore deleted items]<br/>
+- [Restore deleted items](5.x-%7C-Restore-deleted-items)*<br/>
 A complex routine where the items are restored at the right positions, even if the data set is changed. `UndoHelper` is recommended
 
-- [FastScroller](5.x-%7C-FastScroller)<br/>
-Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
+- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*<br/>
+How to automatically load more items on the top OR on the bottom of the list (with custom limits)
 
-- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)<br/>
-How to load more items automatically (with custom limits) or by user choice
-
-- [Update Data Set](5.x-%7C-Update-Data-Set)<br/>
-How to update the data set when a new list is fetched
-
-- [Search Filter](5.x-%7C-Search-Filter)<br/>
+- [Search Filter](5.x-%7C-Search-Filter)*<br/>
 Asynchronous process with synchronization animations
 
-- [Adapter Animations](5.x-%7C-Adapter-Animations)<br/>
+- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br/>
 Fully customizable entry and scrolling animations<br/>
 Coherent with scrolling animations
 
+- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*<br/>
+Allow thirds Layout Managers to work with FlexibleAdapter
+
 ### Extensions
+
+- [Databinding](Extension-%7C-Databinding)*<br/>
+Independent extension library for Databinding
+
+- [FastScroller](5.x-%7C-FastScroller)*<br/>
+Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br/>
 Layout Managers that support Smooth scrolling
 
-- [Divider Item Decoration]<br/>
-Simple item decoration that supports the Section gaps
+- [Divider Item Decoration](5.x-%7C-Divider-Item-Decoration)*<br/>
+Simple item decoration that can display the Section gaps
 
 - [Utils](5.x-%7C-Utils)<br/>
 Highlight text and Dynamic background colors with ripple
@@ -84,7 +90,7 @@ Highlight text and Dynamic background colors with ripple
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)<br/>
 It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
 
-- [UndoHelper]<br/>
+- [UndoHelper](5.x-%7C-UndoHelper)*<br/>
 A new way to restore deleted items
 
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)<br/>
