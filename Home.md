@@ -24,7 +24,7 @@ More advanced configuration and how _FlexibleAdapter_ can be extended and custom
 - [Item interfaces](./5.x-%7C-Item-Interfaces)<br/>
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder`
 
-- [ViewHolders](./5.x-%7C-ViewHolders)*<br/>
+- [ViewHolders](./5.x-%7C-ViewHolders)<br/>
 `FlexibleViewHolder` `ExpandableViewHolder` `AnimatedViewHolder`
 
 - [Callbacks](./5.x-%7C-Callbacks)*<br/>
