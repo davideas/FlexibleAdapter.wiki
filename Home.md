@@ -72,7 +72,7 @@ Allow thirds Layout Managers to work with FlexibleAdapter
 
 ### Extensions
 
-- [Databinding](Extension-%7C-Databinding)*<br/>
+- [Databinding](Extensions-%7C-Databinding)*<br/>
 Independent extension library for Databinding
 
 - [FastScroller](5.x-%7C-FastScroller)*<br/>
