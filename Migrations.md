@@ -135,7 +135,7 @@ But if not configured in the layout or is Zero, then you have 1 new method to ob
 setStickyHeaderElevation(float stickyElevation);
 ```
 
-> **Bonus from my researches:**<br/>
+🥇 **Bonus from my researches:**<br/>
 - _Transparent Sticky Header_ with elevation at the same time
 - _Surgery_ precision on header swapping :-)<br/>
 - _Double background_ not visible anymore on header swapping, if transparency is set.
@@ -144,8 +144,8 @@ setStickyHeaderElevation(float stickyElevation);
 ### ❕ Changes on `selectAll()` and `clearSelection()`
 No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` methods: This means **no more item binding**!<br/>Now, bound _selectable_ ViewHolders will have the `StateListDrawable` background switching status (activated/normal) when I internally invoke `FlexibleViewHolder.toggleSelection()`, so that, all inner views can complete animations with no interruptions.
 
-> **Notes:**
-- The cached ViewHolders are removed when they are recycled by the RecyclerView.
-- The ViewHolders must extend `FlexibleViewHolder`, otherwise, item binding still occurs.
+> ℹ️ The cached ViewHolders are removed when they are recycled by the RecyclerView.
+>
+> ℹ️ The ViewHolders must extend `FlexibleViewHolder`, otherwise, item binding still occurs.
 
 ### Fixes and others changes can be read in [rc1 pre-release page](../releases/tag/5.0.0-rc1).
