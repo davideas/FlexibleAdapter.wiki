@@ -10,7 +10,7 @@
 - _[Migrations](./Migrations)_
 
 ###### Functionalities
-- [Update Data Set](5.x-%7C-Update-Data-Set)*
+- [Update Data Set](5.x-%7C-Update-Data-Set)
 - [Selection modes](./5.x-%7C-Selection-Modes)*
 - [Headers and Sections](5.x-%7C-Headers-and-Sections)*
 - [Scrollable Headers and Footers](5.x-%7C-Scrollable-Headers-and-Footers)
