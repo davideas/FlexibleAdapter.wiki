@@ -35,7 +35,7 @@ If you early adopted a beta version and want to upgrade to the most recent relea
 
 ### More deep into the functionalities
 
-- [Update Data Set](5.x-%7C-Update-Data-Set)*<br/>
+- [Update Data Set](5.x-%7C-Update-Data-Set)<br/>
 How to update the data set when a new list is fetched
 
 - [Selection modes](./5.x-%7C-Selection-Modes)*<br/>
