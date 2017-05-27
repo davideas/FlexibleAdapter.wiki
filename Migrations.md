@@ -1,9 +1,9 @@
-- [Current snapshot (future rc2)](#current-snapshot-future-rc2)
-- [From any 5.0.0 beta --> 5.0.0 release candidate 1](#to-rc1)
+- [From 5.0.0-RC1 ▶️ To 5.0.0-RC2](#to-RC2)
+- [From any 5.0.0-beta ▶️ To 5.0.0-RC1](#to-RC1)
 
 ***
 
-# Current snapshot (future rc2)
+# To RC2
 
 ### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller) _(new wiki page available soon!)_
 When set, by default it auto-hides. It is now independent from FlexibleAdapter (use of a delegate).
@@ -61,7 +61,7 @@ Expected use cases / behaviors:
 
 ---
 
-# To rc1
+# To RC1
 ### A new big feature: [**Scrollable Headers** and **Footers**](./5.x-%7C-Scrollable-Headers-and-Footers).
 ### A new [**EndlessScrolling / LoadingMore**](./5.x-%7C-On-Load-More):
   - 2 new properties `EndlessTargetCount` & `EndlessPageSize` to automatic disable the endless feature and to automatic display a message by updating the content of progressItem when the new `noMoreLoad()` method is invoked.
@@ -135,17 +135,17 @@ But if not configured in the layout or is Zero, then you have 1 new method to ob
 setStickyHeaderElevation(float stickyElevation);
 ```
 
-🥇 **Bonus from my researches:**<br/>
-- _Transparent Sticky Header_ with elevation at the same time
-- _Surgery_ precision on header swapping :-)<br/>
-- _Double background_ not visible anymore on header swapping, if transparency is set.
-- _Fade animation_ on sticky header container, when sticky is enabled or disabled.
+> 🥇 **Bonus from my researches**<br/>
+> - _Transparent Sticky Header_ with elevation at the same time
+> - _Surgery_ precision on header swapping :-)<br/>
+> - _Double background_ not visible anymore on header swapping, if transparency is set.
+> - _Fade animation_ on sticky header container, when sticky is enabled or disabled.
 
 ### ❕ Changes on `selectAll()` and `clearSelection()`
 No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` methods: This means **no more item binding**!<br/>Now, bound _selectable_ ViewHolders will have the `StateListDrawable` background switching status (activated/normal) when I internally invoke `FlexibleViewHolder.toggleSelection()`, so that, all inner views can complete animations with no interruptions.
 
-> ℹ️ The cached ViewHolders are removed when they are recycled by the RecyclerView.
->
-> ℹ️ The ViewHolders must extend `FlexibleViewHolder`, otherwise, item binding still occurs.
+> :information_source: **Note**
+> - The cached ViewHolders are removed when they are recycled by the RecyclerView.
+> - The ViewHolders must extend `FlexibleViewHolder`, otherwise, item binding still occurs.
 
 ### Fixes and others changes can be read in [rc1 pre-release page](../releases/tag/5.0.0-rc1).
