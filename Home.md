@@ -84,7 +84,7 @@ Layout Managers that support Smooth scrolling
 - [Divider Item Decoration](5.x-%7C-Divider-Item-Decoration)*<br/>
 Simple item decoration that can display the Section gaps
 
-- [Utils](5.x-%7C-Utils)<br/>
+- [Utils](5.x-%7C-Utils)*<br/>
 Highlight text and Dynamic background colors with ripple
 
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)<br/>
