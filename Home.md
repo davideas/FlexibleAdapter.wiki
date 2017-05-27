@@ -27,7 +27,7 @@ More advanced configuration and how _FlexibleAdapter_ can be extended and custom
 - [ViewHolders](./5.x-%7C-ViewHolders)<br/>
 `FlexibleViewHolder` `ExpandableViewHolder` `AnimatedViewHolder`
 
-- [Callbacks](./5.x-%7C-Callbacks)*<br/>
+- [Callbacks](./5.x-%7C-Callbacks)<br/>
 Events generated from the Adapter and from the ViewHolders
 
 - _[Migrations](./Migrations)_<br/>
