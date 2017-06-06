@@ -70,9 +70,7 @@ Expected use cases / behaviors:
 - Start filter > Delete items with Undo > Undo > Items are restored at the filtered positions.
 - Start filter > Delete items with Undo > Change filter again > Commit is triggered > New Filter is applied.
 
-### Details of changes and fixes:
-- [RC2 pre-release page](../releases/tag/5.0.0-rc2).
-- [Snapshots and Pre-Releases for FlexibleAdapter v5.0.0](https://github.com/davideas/FlexibleAdapter/issues/39#issuecomment-280097470)
+### Details of changes and fixes can be read in [RC2 pre-release page](../releases/tag/5.0.0-rc2).
 
 ---
 
@@ -163,4 +161,4 @@ No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` metho
 > - The cached ViewHolders are removed when they are recycled by the RecyclerView.
 > - The ViewHolders must extend `FlexibleViewHolder`, otherwise, item binding still occurs.
 
-### Fixes and others changes can be read in [rc1 pre-release page](../releases/tag/5.0.0-rc1).
+### Fixes and others changes can be read in [RC1 pre-release page](../releases/tag/5.0.0-rc1).
