@@ -9,18 +9,18 @@
 When set, by default it auto-hides. It is now independent from FlexibleAdapter (use of a delegate).
 More details in issue [#34](https://github.com/davideas/FlexibleAdapter/issues/34).
 
-### Endless scrolling in both directions
+### [Endless scrolling](./5.x-%7C-On-Load-More) in both directions
 If activated with `setTopEndless()`, items can only be inserted at the top of the list, top endless is complementary to the bottom endless.
 
-### Support of third LayoutManagers
+### Support of [Thirds Layout Managers](./5.x-%7C-Thirds-Layout-Managers)
 You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager` and assign it to the `RecyclerView` as usual.
 
-### New advanced _FlexibleItemDecoration_
+### New advanced [Flexible Item Decoration](./5.x-%7C-Flexible-Item-Decoration)
 - Can add _equal_ space to all sides of items and the offset is customizable based on the view type.
 - Recognizes the sections of `FlexibleAdapter` and can add gap offset between them.
 - Recognizes the orientation of the current Layout.
 - Supports the default and also custom dividers.
-- [etc...](https://github.com/davideas/FlexibleAdapter/issues/382).
+- [etc...](../issues/382).
 
 ### ❕ List copy is made inside
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
@@ -71,7 +71,8 @@ Expected use cases / behaviors:
 - Start filter > Delete items with Undo > Change filter again > Commit is triggered > New Filter is applied.
 
 ### Details of changes and fixes:
-[Snapshots and Pre-Releases for FlexibleAdapter v5.0.0](https://github.com/davideas/FlexibleAdapter/issues/39#issuecomment-280097470)
+- [RC2 pre-release page](../releases/tag/5.0.0-rc2).
+- [Snapshots and Pre-Releases for FlexibleAdapter v5.0.0](https://github.com/davideas/FlexibleAdapter/issues/39#issuecomment-280097470)
 
 ---
 
