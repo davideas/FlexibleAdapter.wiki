@@ -34,7 +34,7 @@ public MyViewHolder createViewHolder(View view, FlexibleAdapter adapter) {
 }
 ```
 
-### ❕ Changing vatiable names to set selection mode
+### ❕ Changing variable names to set selection mode
 Use the interface `Mode` to pick up the selection mode (constants `MODE_*` are now deprecated). For instance:
 ``` java
 mAdapter.setMode(Mode.MULTI);
