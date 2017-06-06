@@ -15,6 +15,13 @@ If activated with `setTopEndless()`, items can only be inserted at the top of th
 ### Support of third LayoutManagers
 You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager` and assign it to the `RecyclerView` as usual.
 
+### New advanced _FlexibleItemDecoration_
+- Can add _equal_ space to all sides of items and the offset is customizable based on the view type.
+- Recognizes the sections of `FlexibleAdapter` and can add gap offset between them.
+- Recognizes the orientation of the current Layout.
+- Supports the default and also custom dividers.
+- [etc...](https://github.com/davideas/FlexibleAdapter/issues/382).
+
 ### ❕ List copy is made inside
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
 
@@ -26,6 +33,13 @@ public MyViewHolder createViewHolder(View view, FlexibleAdapter adapter) {
 	return new MyViewHolder(view, adapter);
 }
 ```
+
+### ❕ Changing vatiable names to set selection mode
+Use the interface `Mode` to pick up the selection mode (constants `MODE_*` are now deprecated). For instance:
+``` java
+mAdapter.setMode(Mode.MULTI);
+```
+However, if you use the `ActionModeHelper`, the update is already done.
 
 ### ❗️ Get rid of _Method B_ to create and bind ViewHolders
 _Method B_ is the classic way to implement the Adapter by overriding `onCreateViewHolder()` & `onBindViewHolder()`. Those methods will be now declared `final`, because _Method A_ will be the new standard.
