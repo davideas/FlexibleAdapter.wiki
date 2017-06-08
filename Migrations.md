@@ -30,7 +30,7 @@ Unfortunately, you will have to adapt the method `createViewHolder()` in **ALL**
 ``` java
 @Override
 public MyViewHolder createViewHolder(View view, FlexibleAdapter adapter) {
-	return new MyViewHolder(view, adapter);
+    return new MyViewHolder(view, adapter);
 }
 ```
 
@@ -107,28 +107,28 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 <!-- SwipeRefreshLayout is optional.
      And if you need to drag items, this layout must be disabled! -->
 <android.support.v4.widget.SwipeRefreshLayout
-	android:id="@+id/swipeRefreshLayout"
-	android:layout_width="match_parent"
-	android:layout_height="match_parent">
+    android:id="@+id/swipeRefreshLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
 
-	<!-- This FrameLayout is still mandatory ONLY IF sticky header is enabled. This
-		 layout will help to receive the inflated layout at runtime and to display the
-		 Refresh circle AND the FastScroll on the top of sticky_header_layout. -->
-	<FrameLayout
-		android:layout_width="match_parent"
-		android:layout_height="match_parent">
+    <!-- This FrameLayout is still mandatory ONLY IF sticky header is enabled. This
+         layout will help to receive the inflated layout at runtime and to display the
+         Refresh circle AND the FastScroll on the top of sticky_header_layout. -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
 
-		<android.support.v7.widget.RecyclerView
-			android:id="@+id/recycler_view"
-			android:layout_width="match_parent"
-			android:layout_height="match_parent"
-			tools:listitem="@layout/recycler_adapter_item"/>
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:listitem="@layout/recycler_adapter_item"/>
 
-		<!-- NOT NEEDED ANYMORE!! This layout is generated at runtime when
-			 sticky headers are enabled. So you can safely remove it. -->
-		<!--<include layout="@layout/sticky_header_layout"/>-->
+        <!-- NOT NEEDED ANYMORE!! This layout is generated at runtime when
+             sticky headers are enabled. So you can safely remove it. -->
+        <!--<include layout="@layout/sticky_header_layout"/>-->
 
-	</FrameLayout>
+    </FrameLayout>
 
 </android.support.v4.widget.SwipeRefreshLayout>
 ```
@@ -136,11 +136,11 @@ However, we still need a `FrameLayout` to wrap the `RecyclerView` in case of sti
 - **Transparent header and Elevation on header**. Now, it is super easy to add the tranparency and elevation to the header item, the values are taken from the header item layout:
 ``` xml
 <RelativeLayout	xmlns:android="http://schemas.android.com/apk/res/android"
-	android:layout_width="match_parent"
-	android:layout_height="wrap_content"
-	android:background="#aa7e57c2" <--- transparent background
-	android:elevation="5dp">       <--- elevation for header item + sticky header
-	...
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#aa7e57c2" <--- transparent background
+    android:elevation="5dp">       <--- elevation for header item + sticky header
+    ...
 </RelativeLayout>
 ```
 But if not configured in the layout or is Zero, then you have 1 new method to obtain this effect: _header item flat + sticky header elevated_:
@@ -148,7 +148,7 @@ But if not configured in the layout or is Zero, then you have 1 new method to ob
 setStickyHeaderElevation(float stickyElevation);
 ```
 
-> 🥇 **Bonus from my researches:**<br/>
+> :medal_sports: **Bonus from my researches:**<br/>
 > - _Transparent Sticky Header_ with elevation at the same time
 > - _Surgery_ precision on header swapping :-)<br/>
 > - _Double background_ not visible anymore on header swapping, if transparency is set.
