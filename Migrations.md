@@ -25,6 +25,13 @@ You can make compatible any third LayoutManagers with `FlexibleAdapter` by imple
 ### ❕ List copy is made inside
 Adapter now makes a copy of the provided list (`new ArrayList(userList)`) at _startup_, _updateDataSet_ and _filterItems_, before applying features, as consequence you should remove the copy of the list in these 3 situations.
 
+### ❕ Changing variable names to set selection mode
+Use the interface `Mode` to pick up the selection mode (constants `MODE_*` are now deprecated). For instance:
+``` java
+mAdapter.setMode(Mode.MULTI);
+```
+However, if you use the `ActionModeHelper`, the update is already done.
+
 ### ❗️ Simpler way to create ViewHolder
 Unfortunately, you will have to adapt the method `createViewHolder()` in **ALL** of your `IFlexible` implementation. Now the inflated view is already provided so it will simplify the user code. The `IFlexible` interface now wants you to implement the method as following:
 ``` java
@@ -33,13 +40,6 @@ public MyViewHolder createViewHolder(View view, FlexibleAdapter adapter) {
     return new MyViewHolder(view, adapter);
 }
 ```
-
-### ❕ Changing variable names to set selection mode
-Use the interface `Mode` to pick up the selection mode (constants `MODE_*` are now deprecated). For instance:
-``` java
-mAdapter.setMode(Mode.MULTI);
-```
-However, if you use the `ActionModeHelper`, the update is already done.
 
 ### ❗️ Get rid of _Method B_ to create and bind ViewHolders
 _Method B_ is the classic way to implement the Adapter by overriding `onCreateViewHolder()` & `onBindViewHolder()`. Those methods will be now declared `final`, because _Method A_ will be the new standard.
@@ -54,7 +54,7 @@ Item interfaces will now mandatory implement the following methods:
 ### ❗️ Important changes on methods:
 - `onPostUpdate()` and `onPostFilter()` now require to call `super()` otherwise the emptyView won't get notified!
 - `updateDataSet()` and `filterItems()` have hidden items (headers & expanded items) inserted before applying the features, so they won't get notified for removing and adding same items, but only for updating. This will improve performance avoiding useless notifications.
-- You can choose if an item will be rebound or not: `shouldNotifyChange(IFlexible newItem)` has been added to `IFlexible` interface, enabled by default, override to change behaviour.
+- You can choose if an item will be rebound or not: `shouldNotifyChange(IFlexible newItem)` has been added to `IFlexible` interface, enabled by default. Override to change behaviour.
 
 ### ❗️ Important changes on classes:
 - Renamed `DividerItemDecoration` to `FlexibleItemDecoration`.
@@ -72,7 +72,7 @@ Expected use cases / behaviors:
 
 ### Details of changes and fixes can be read in [RC2 pre-release page](../releases/tag/5.0.0-rc2).
 
----
+***
 
 # To RC1
 ### A new big feature: [**Scrollable Headers** and **Footers**](./5.x-%7C-Scrollable-Headers-and-Footers).
@@ -84,7 +84,7 @@ Expected use cases / behaviors:
 
 ### ❗️ Refactoring and Deprecation
 - **OnUpdateListener** size: The parameter "size" now represents ONLY the main items count. Scrollable Headers and Footers are **not** counted if present.
-- Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline.<br/>
+- Many functions have been **Refactored and deprecated**. The old code will be removed in the final release. You should upgrade your code before that deadline.<br>
 **For an accurate migration -> read issue [#200](../issues/200)**.
 ``` java
 // Deprecated
@@ -148,14 +148,14 @@ But if not configured in the layout or is Zero, then you have 1 new method to ob
 setStickyHeaderElevation(float stickyElevation);
 ```
 
-> :medal_sports: **Bonus from my researches:**<br/>
+> :medal_sports: **Bonus from my researches:**<br>
 > - _Transparent Sticky Header_ with elevation at the same time
-> - _Surgery_ precision on header swapping :-)<br/>
+> - _Surgery_ precision on header swapping :-)<br>
 > - _Double background_ not visible anymore on header swapping, if transparency is set.
 > - _Fade animation_ on sticky header container, when sticky is enabled or disabled.
 
 ### ❕ Changes on `selectAll()` and `clearSelection()`
-No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` methods: This means **no more item binding**!<br/>Now, bound _selectable_ ViewHolders will have the `StateListDrawable` background switching status (activated/normal) when I internally invoke `FlexibleViewHolder.toggleSelection()`, so that, all inner views can complete animations with no interruptions.
+No more `notifyItemRangeChanged()` in `selectAll()` and `clearSelection()` methods: This means **no more item binding**!<br>Now, bound _selectable_ ViewHolders will have the `StateListDrawable` background switching status (activated/normal) when I internally invoke `FlexibleViewHolder.toggleSelection()`, so that, all inner views can complete animations with no interruptions.
 
 > :information_source: **Note:**
 > - The cached ViewHolders are removed when they are recycled by the RecyclerView.
