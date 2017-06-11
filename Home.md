@@ -8,6 +8,14 @@ The ViewHolders receive the events from the users and allow or disallow an actio
 
 _Adapter_ and _ViewHolders_, have some configuration where the developer can customize the behaviors for the own use case.
 
+<div align="center">
+
+![Layout Linear](https://github.com/davideas/FlexibleAdapter/blob/master/screenshots/wiki_layout_linear.png)
+![Layout Grid](https://github.com/davideas/FlexibleAdapter/blob/master/screenshots/wiki_layout_grid.png)
+![Layout Staggered Grid](https://github.com/davideas/FlexibleAdapter/blob/master/screenshots/wiki_layout_staggered_grid.png)
+
+</div>
+
 ## Tutorial of the functionalities
 
 ### The basics
