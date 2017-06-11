@@ -5,7 +5,7 @@
 
 # To RC2
 
-### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller) _(new wiki page available soon!)_
+### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller)
 When set, by default it auto-hides. It is now independent from FlexibleAdapter (use of a delegate).
 More details in issue [#34](https://github.com/davideas/FlexibleAdapter/issues/34).
 
@@ -15,7 +15,7 @@ If activated with `setTopEndless()`, items can only be inserted at the top of th
 ### Support of [Thirds Layout Managers](./5.x-%7C-Thirds-Layout-Managers) _(new wiki page available soon!)_
 You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager` and assign it to the `RecyclerView` as usual.
 
-### New advanced [Flexible Item Decoration](./5.x-%7C-Flexible-Item-Decoration) _(new wiki page available soon!)_
+### New advanced [Flexible Item Decoration](./5.x-%7C-Flexible-Item-Decoration)
 - Can add _equal_ space to all sides of items and the offset is customizable based on the view type.
 - Recognizes the sections of `FlexibleAdapter` and can add gap offset between them.
 - Recognizes the orientation of the current Layout.
