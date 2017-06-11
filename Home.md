@@ -12,98 +12,98 @@ _Adapter_ and _ViewHolders_, have some configuration where the developer can cus
 
 ### The basics
 
-- [Library structure](./5.x-%7C-Library-Structure)<br/>
+- [Library structure](./5.x-%7C-Library-Structure)<br>
 Classes and package organization
 
-- [Setting Up](./5.x-%7C-Setting-Up)<br/>
+- [Setting Up](./5.x-%7C-Setting-Up)<br>
 Short step-by-step for Adapter creation and initialization
 
-- [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)<br/>
+- [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)<br>
 More advanced configuration and how _FlexibleAdapter_ can be extended and customized
 
-- [Item interfaces](./5.x-%7C-Item-Interfaces)<br/>
+- [Item interfaces](./5.x-%7C-Item-Interfaces)<br>
 `IFlexible` `IExpandable` `IHeader` `ISectionable` `IFilterable` `IHolder`
 
-- [ViewHolders](./5.x-%7C-ViewHolders)<br/>
+- [ViewHolders](./5.x-%7C-ViewHolders)<br>
 `FlexibleViewHolder` `ExpandableViewHolder` `AnimatedViewHolder`
 
-- [Callbacks](./5.x-%7C-Callbacks)<br/>
+- [Callbacks](./5.x-%7C-Callbacks)<br>
 Events generated from the Adapter and from the ViewHolders
 
-- _[Migrations](./Migrations)_<br/>
+- _[Migrations](./Migrations)_<br>
 If you early adopted a beta version and want to upgrade to the most recent release
 
 ### More deep into the functionalities
 
-- [Update Data Set](5.x-%7C-Update-Data-Set)<br/>
+- [Update Data Set](5.x-%7C-Update-Data-Set)<br>
 How to update the data set when a new list is fetched
 
-- [Selection modes](./5.x-%7C-Selection-Modes)<br/>
+- [Selection modes](./5.x-%7C-Selection-Modes)<br>
 `IDLE` `SINGLE` `MULTI`
 
-- [Headers and Sections](5.x-%7C-Headers-and-Sections)*<br/>
-The most searched functionality<br/>
+- [Headers and Sections](5.x-%7C-Headers-and-Sections)*<br>
+The most searched functionality<br>
 Here 2 use cases are presented to create sections with _clickable sticky_ headers
 
-- [Scrollable Headers and Footers](5.x-%7C-Scrollable-Headers-and-Footers)<br/>
+- [Scrollable Headers and Footers](5.x-%7C-Scrollable-Headers-and-Footers)<br>
 Special items that lay at first and last positions, but scroll along with main items
 
-- [Expandable items](5.x-%7C-Expandable-items)*<br/>
+- [Expandable items](5.x-%7C-Expandable-items)*<br>
 Discover the functionalities around the expandable item that have been implemented
 
-- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*<br/>
+- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*<br>
 Pre-implemented `ItemTouchHelperCallback`
 
-- [Restore deleted items](5.x-%7C-Restore-deleted-items)*<br/>
+- [Restore deleted items](5.x-%7C-Restore-deleted-items)*<br>
 A complex routine where the items are restored at the right positions, even if the data set is changed. `UndoHelper` is recommended
 
-- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*<br/>
+- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*<br>
 How to automatically load more items on the top OR on the bottom of the list (with custom limits)
 
-- [Search Filter](5.x-%7C-Search-Filter)*<br/>
+- [Search Filter](5.x-%7C-Search-Filter)*<br>
 Asynchronous process with synchronization animations
 
-- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br/>
-Fully customizable entry and scrolling animations<br/>
+- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br>
+Fully customizable entry and scrolling animations<br>
 Coherent with scrolling animations
 
-- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*<br/>
+- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*<br>
 Allow thirds Layout Managers to work with FlexibleAdapter
 
 ### Extensions
 
-- [Databinding](Extensions-%7C-Databinding)*<br/>
+- [Databinding](Extensions-%7C-Databinding)*<br>
 Independent extension library for Databinding
 
-- [FastScroller](5.x-%7C-FastScroller)*<br/>
+- [FastScroller](5.x-%7C-FastScroller)<br>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 
-- [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br/>
+- [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
 
-- [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)*<br/>
+- [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)*<br>
 Advanced item decoration that can display the Section gaps, item offsets and custom dividers
 
-- [Utils](5.x-%7C-Utils)*<br/>
+- [Utils](5.x-%7C-Utils)*<br>
 Highlight text and Dynamic background colors with ripple
 
-- [ActionModeHelper](5.x-%7C-ActionModeHelper)<br/>
+- [ActionModeHelper](5.x-%7C-ActionModeHelper)<br>
 It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
 
-- [UndoHelper](5.x-%7C-UndoHelper)*<br/>
+- [UndoHelper](5.x-%7C-UndoHelper)*<br>
 A new way to restore deleted items
 
-- [AnimatorHelper](5.x-%7C-AnimatorHelper)<br/>
+- [AnimatorHelper](5.x-%7C-AnimatorHelper)<br>
 Simplify the way to add animators for scroll animations
 
-- [Payload](5.x-%7C-Payload)<br/>
+- [Payload](5.x-%7C-Payload)<br>
 Predefined events in an Enumeration
 
 ### Demo App
 
-- [MainActivity & Fragments](5.x-%7C-Demo-App)<br/>
+- [MainActivity & Fragments](5.x-%7C-Demo-App)<br>
 How the demo app is organized
 
-<br/>\* = _Under revision!_
+<br>\* = _Under revision!_
 
 _<div align="right">[Start the Tutorial >](./5.x-%7C-library-structure)</div>_
