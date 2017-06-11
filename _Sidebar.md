@@ -24,7 +24,7 @@
 
 ###### Extensions
 - [Databinding](Extensions-%7C-Databinding)*
-- [FastScroller](5.x-%7C-FastScroller)*
+- [FastScroller](5.x-%7C-FastScroller)
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)*
 - [Utils](5.x-%7C-Utils)*
