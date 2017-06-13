@@ -49,7 +49,7 @@ How to update the data set when a new list is fetched
 - [Selection modes](./5.x-%7C-Selection-Modes)<br>
 `IDLE` `SINGLE` `MULTI`
 
-- [Headers and Sections](5.x-%7C-Headers-and-Sections)*<br>
+- [Headers and Sections](5.x-%7C-Headers-and-Sections)<br>
 The most searched functionality<br>
 Here 2 use cases are presented to create sections with _clickable sticky_ headers
 
