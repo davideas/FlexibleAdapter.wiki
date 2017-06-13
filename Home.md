@@ -66,7 +66,7 @@ Pre-implemented `ItemTouchHelperCallback`
 - [Restore deleted items](5.x-%7C-Restore-deleted-items)*<br>
 A complex routine where the items are restored at the right positions, even if the data set is changed. `UndoHelper` is recommended
 
-- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*<br>
+- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)<br>
 How to automatically load more items on the top OR on the bottom of the list (with custom limits)
 
 - [Search Filter](5.x-%7C-Search-Filter)*<br>
