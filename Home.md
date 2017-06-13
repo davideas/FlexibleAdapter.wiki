@@ -41,6 +41,7 @@ Events generated from the Adapter and from the ViewHolders
 - _[Migrations](./Migrations)_<br>
 If you early adopted a beta version and want to upgrade to the most recent release
 
+
 ### More deep into the functionalities
 
 - [Update Data Set](5.x-%7C-Update-Data-Set)<br>
@@ -71,17 +72,8 @@ How to automatically load more items on the top OR on the bottom of the list (wi
 - [Search Filter](5.x-%7C-Search-Filter)*<br>
 Asynchronous process with synchronization animations
 
-- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br>
-Fully customizable entry and scrolling animations<br>
-Coherent with scrolling animations
 
-- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*<br>
-Allow thirds Layout Managers to work with FlexibleAdapter
-
-### Extensions
-
-- [Databinding](Extensions-%7C-Databinding)*<br>
-Independent extension library for Databinding
+### Extensions UI
 
 - [FastScroller](5.x-%7C-FastScroller)<br>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
@@ -89,8 +81,15 @@ Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
 
+- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*<br>
+Allow thirds Layout Managers to work with FlexibleAdapter
+
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)*<br>
 Advanced item decoration that can display the Section gaps, item offsets and custom dividers
+
+- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br>
+Fully customizable entry and scrolling animations<br>
+Coherent with scrolling animations
 
 - [Utils](5.x-%7C-Utils)*<br>
 Highlight text and Dynamic background colors with ripple
@@ -106,6 +105,11 @@ Simplify the way to add animators for scroll animations
 
 - [Payload](5.x-%7C-Payload)<br>
 Predefined events in an Enumeration
+
+### Extensions
+
+- [Databinding](Extensions-%7C-Databinding)*<br>
+Independent extension library for Databinding
 
 ### Demo App
 
