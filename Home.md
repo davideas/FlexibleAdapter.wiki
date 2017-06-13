@@ -72,6 +72,10 @@ How to automatically load more items on the top OR on the bottom of the list (wi
 - [Search Filter](5.x-%7C-Search-Filter)*<br>
 Asynchronous process with synchronization animations
 
+- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br>
+Fully customizable entry and scrolling animations<br>
+Coherent with scrolling animations
+
 
 ### Extensions UI
 
@@ -86,10 +90,6 @@ Allow thirds Layout Managers to work with FlexibleAdapter
 
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)*<br>
 Advanced item decoration that can display the Section gaps, item offsets and custom dividers
-
-- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br>
-Fully customizable entry and scrolling animations<br>
-Coherent with scrolling animations
 
 - [Utils](5.x-%7C-Utils)*<br>
 Highlight text and Dynamic background colors with ripple
@@ -106,10 +106,12 @@ Simplify the way to add animators for scroll animations
 - [Payload](5.x-%7C-Payload)<br>
 Predefined events in an Enumeration
 
+
 ### Extensions
 
 - [Databinding](Extensions-%7C-Databinding)*<br>
 Independent extension library for Databinding
+
 
 ### Demo App
 
