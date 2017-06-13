@@ -17,7 +17,7 @@
 - [Expandable items](5.x-%7C-Expandable-items)*
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*
 - [Restore deleted items](5.x-%7C-Restore-deleted-items)*
-- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*
+- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)
 - [Search Filter](5.x-%7C-Search-Filter)*
 - [Adapter Animations](5.x-%7C-Adapter-Animations)*
 
