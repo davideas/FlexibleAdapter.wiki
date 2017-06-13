@@ -21,7 +21,7 @@
 - [Search Filter](5.x-%7C-Search-Filter)*
 - [Adapter Animations](5.x-%7C-Adapter-Animations)*
 
-###### Extensions UI
+###### UI Extensions
 - [FastScroller](5.x-%7C-FastScroller)
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
 - [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*
@@ -32,7 +32,7 @@
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)
 - [Payload](5.x-%7C-Payload)
 
-###### Extensions
+###### Adapter Extensions
 - [Databinding](Extensions-%7C-Databinding)*
 
 ###### Demo App
