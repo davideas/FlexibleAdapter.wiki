@@ -77,7 +77,7 @@ Fully customizable entry and scrolling animations<br>
 Coherent with scrolling animations
 
 
-### Extensions UI
+### UI Extensions
 
 - [FastScroller](5.x-%7C-FastScroller)<br>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
@@ -107,7 +107,7 @@ Simplify the way to add animators for scroll animations
 Predefined events in an Enumeration
 
 
-### Extensions
+### Adapter Extensions
 
 - [Databinding](Extensions-%7C-Databinding)*<br>
 Independent extension library for Databinding
