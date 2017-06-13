@@ -19,19 +19,21 @@
 - [Restore deleted items](5.x-%7C-Restore-deleted-items)*
 - [Search Filter](5.x-%7C-Search-Filter)*
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)*
-- [Adapter Animations](5.x-%7C-Adapter-Animations)*
-- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*
 
-###### Extensions
-- [Databinding](Extensions-%7C-Databinding)*
+###### Extensions UI
 - [FastScroller](5.x-%7C-FastScroller)
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
+- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)
+- [Adapter Animations](5.x-%7C-Adapter-Animations)*
 - [Utils](5.x-%7C-Utils)*
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
 - [UndoHelper](5.x-%7C-UndoHelper)*
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)
 - [Payload](5.x-%7C-Payload)
+
+###### Extensions
+- [Databinding](Extensions-%7C-Databinding)*
 
 ###### Demo App
 
