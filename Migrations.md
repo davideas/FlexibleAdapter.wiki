@@ -4,7 +4,6 @@
 ***
 
 # To RC2
-
 ### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller)
 When set, by default it auto-hides. It is now independent from FlexibleAdapter (use of a delegate).
 More details in issue [#34](https://github.com/davideas/FlexibleAdapter/issues/34).
@@ -70,9 +69,27 @@ Expected use cases / behaviors:
 - Start filter > Delete items with Undo > Undo > Items are restored at the filtered positions.
 - Start filter > Delete items with Undo > Change filter again > Commit is triggered > New Filter is applied.
 
+### ❕ Update to support library 25.4.0
+From https://developer.android.com/topic/libraries/support-library/setup.html:
+> The support libraries are now available through Google's Maven repository. You do not need to download the support repository from the SDK Manager.
+
+Make sure that the repositories section includes a maven section with the "https://maven.google.com" endpoint.
+``` groovy
+allprojects {
+    repositories {
+        jcenter()
+        maven {
+            url "https://maven.google.com"
+        }
+    }
+}
+```
+
 ### Details of changes and fixes can be read in [RC2 pre-release page](../releases/tag/5.0.0-rc2).
 
+
 ***
+
 
 # To RC1
 ### A new big feature: [**Scrollable Headers** and **Footers**](./5.x-%7C-Scrollable-Headers-and-Footers).
