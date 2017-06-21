@@ -69,7 +69,7 @@ A complex routine where the items are restored at the right positions, even if t
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)<br>
 How to automatically load more items on the top OR on the bottom of the list (with custom limits)
 
-- [Search Filter](5.x-%7C-Search-Filter)*<br>
+- [Search Filter](5.x-%7C-Search-Filter)<br>
 Asynchronous process with synchronization animations
 
 - [Adapter Animations](5.x-%7C-Adapter-Animations)*<br>
