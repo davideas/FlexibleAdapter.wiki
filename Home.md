@@ -91,7 +91,7 @@ Allow thirds Layout Managers to work with FlexibleAdapter
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)*<br>
 Advanced item decoration that can display the Section gaps, item offsets and custom dividers
 
-- [Utils](5.x-%7C-Utils)*<br>
+- [Utils](5.x-%7C-Utils)<br>
 Highlight text and Dynamic background colors with ripple
 
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)<br>
