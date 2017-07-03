@@ -72,7 +72,7 @@ How to automatically load more items on the top OR on the bottom of the list (wi
 - [Search Filter](5.x-%7C-Search-Filter)<br>
 Asynchronous process with synchronization animations
 
-- [Adapter Animations](5.x-%7C-Adapter-Animations)*<br>
+- [Adapter Animations](5.x-%7C-Adapter-Animations)<br>
 Fully customizable entry and scrolling animations<br>
 Coherent with scrolling animations
 
