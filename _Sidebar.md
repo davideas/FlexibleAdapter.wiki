@@ -19,7 +19,7 @@
 - [Restore deleted items](5.x-%7C-Restore-deleted-items)*
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)
 - [Search Filter](5.x-%7C-Search-Filter)
-- [Adapter Animations](5.x-%7C-Adapter-Animations)*
+- [Adapter Animations](5.x-%7C-Adapter-Animations)
 
 ###### UI Extensions
 - [FastScroller](5.x-%7C-FastScroller)
