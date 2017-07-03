@@ -57,7 +57,7 @@ Here 2 use cases are presented to create sections with _clickable sticky_ header
 - [Scrollable Headers and Footers](5.x-%7C-Scrollable-Headers-and-Footers)<br>
 Special items that lay at first and last positions, but scroll along with main items
 
-- [Expandable items](5.x-%7C-Expandable-items)*<br>
+- [Expandable items](5.x-%7C-Expandable-items)<br>
 Discover the functionalities around the expandable item that have been implemented
 
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*<br>
