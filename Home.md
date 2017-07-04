@@ -85,10 +85,10 @@ Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
 
-- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*<br>
+- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)<br>
 Allow thirds Layout Managers to work with FlexibleAdapter
 
-- [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)*<br>
+- [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)<br>
 Advanced item decoration that can display the Section gaps, item offsets and custom dividers
 
 - [Utils](5.x-%7C-Utils)<br>
