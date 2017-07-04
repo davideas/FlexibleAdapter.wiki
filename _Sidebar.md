@@ -24,7 +24,7 @@
 ###### UI Extensions
 - [FastScroller](5.x-%7C-FastScroller)
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
-- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)*
+- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
