@@ -11,7 +11,7 @@ More details in issue [#34](https://github.com/davideas/FlexibleAdapter/issues/3
 ### [Endless scrolling](./5.x-%7C-On-Load-More) in both directions
 If activated with `setTopEndless()`, items can only be inserted at the top of the list, top endless is complementary to the bottom endless.
 
-### Support of [Thirds Layout Managers](./5.x-%7C-Thirds-Layout-Managers) _(new wiki page available soon!)_
+### Support of [Thirds Layout Managers](./5.x-%7C-Thirds-Layout-Managers)
 You can make compatible any third LayoutManagers with `FlexibleAdapter` by implementing it with `IFlexibleLayoutManager` and assign it to the `RecyclerView` as usual.
 
 ### New advanced [Flexible Item Decoration](./5.x-%7C-Flexible-Item-Decoration)
