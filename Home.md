@@ -60,7 +60,7 @@ Special items that lay at first and last positions, but scroll along with main i
 - [Expandable items](5.x-%7C-Expandable-items)<br>
 Discover the functionalities around the expandable item that have been implemented
 
-- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)*<br>
+- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)<br>
 Pre-implemented `ItemTouchHelperCallback`
 
 - [Restore deleted items](5.x-%7C-Restore-deleted-items)*<br>
