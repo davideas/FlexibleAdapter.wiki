@@ -73,9 +73,6 @@ Asynchronous process with synchronization animations
 Fully customizable entry and scrolling animations<br>
 Coherent with scrolling animations
 
-- [Logger Custom Tags](5.x-%7C-Logger-Custom-Tags)<br>
-To distinguish the Adapter logs when used in more Views/Pages
-
 
 ### UI Extensions
 
