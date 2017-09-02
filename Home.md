@@ -73,6 +73,9 @@ Asynchronous process with synchronization animations
 Fully customizable entry and scrolling animations<br>
 Coherent with scrolling animations
 
+- [Logger Tags](5.x-%7C-Logger-Tags)<br>
+To distinguish the Adapter logs when used in more Views/Pages
+
 
 ### UI Extensions
 
@@ -103,8 +106,6 @@ Simplify the way to add animators for scroll animations
 - [Payload](5.x-%7C-Payload)<br>
 Predefined events in an Enumeration
 
-- [Logger Tags](5.x-%7C-Logger-Tags)<br>
-To distinguish the Adapter logs when used in more Views/Pages
 
 ### Adapter Extensions
 
