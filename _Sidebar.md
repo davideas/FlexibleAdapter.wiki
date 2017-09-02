@@ -27,9 +27,10 @@
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
-- [UndoHelper](5.x-%7C-UndoHelper)*
+- [UndoHelper](5.x-%7C-UndoHelper)
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)
 - [Payload](5.x-%7C-Payload)
+- [Logger Tags](5.x-%7C-Logger-Tags)
 
 ###### Adapter Extensions
 - [Databinding](Extensions-%7C-Databinding)*
