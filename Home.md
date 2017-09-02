@@ -94,7 +94,7 @@ Highlight text and Dynamic background colors with ripple
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)<br>
 It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
 
-- [UndoHelper](5.x-%7C-UndoHelper)*<br>
+- [UndoHelper](5.x-%7C-UndoHelper)<br>
 A new way to restore deleted items
 
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)<br>
@@ -103,6 +103,8 @@ Simplify the way to add animators for scroll animations
 - [Payload](5.x-%7C-Payload)<br>
 Predefined events in an Enumeration
 
+- [Logger Tags](5.x-%7C-Logger-Tags)<br>
+To distinguish the Adapter logs when used in more Views/Pages
 
 ### Adapter Extensions
 
