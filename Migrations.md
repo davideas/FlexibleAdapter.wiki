@@ -1,7 +1,72 @@
+- [From 5.0.0-RC2 ▶️ To 5.0.0-RC3](#to-RC3)
 - [From 5.0.0-RC1 ▶️ To 5.0.0-RC2](#to-RC2)
 - [From any 5.0.0-beta ▶️ To 5.0.0-RC1](#to-RC1)
 
 ***
+
+# To RC3
+### LiveData Extension
+With RC3 release, I publish also an independent library (in alpha version) to support the new _Android Arch_ library. I would like you will test and eventually give suggestions for improvements. The LiveData extension should simplify the transformation of live items from any Repository to FlexibleAdapter.
+> :information_source: **Note**: I'll provide documentation and an example of usage soon.
+
+### Item View Type
+FlexibleAdapter auto-mapping is now based on the return value of `getItemViewType` in `IFlexible`. This gives flexibility to reuse same Layout for multiple item types as explained in [#430](https://github.com/davideas/FlexibleAdapter/issues/430). For who inherits from `AbstractFlexibleItem`, this change is transparent.
+> :information_source: **Note**: You should stick to implement only `getLayoutRes()` to identify an unique viewType, since `getItemViewType` is optional for advanced usage and exceptional cases.
+
+### CustomTags in logs
+Different TAGs for multiple Adapter instances can now be set, usage example:
+``` java
+FlexibleAdapter.useTag("OverallAdapter");
+mAdapter = new OverallAdapter(getActivity());
+```
+
+### ❗️ Revised `UndoHelper`
+- Deprecated `OnActionListener` in UndoHelper also `onPreAction()` and `onPostAction()`.<br>New comprehensive methods name: **Renamed** the 2 callbacks methods in `OnUndoListener` and **renamed** also the method `remove` series:
+``` java
+.withAction(int action, OnActionListener listener) >>> .withAction(@Action int action)
+.remove(...) >>> .start(...) // Still returns Snackbar object
+
+OnActionListener >>> !!deprecated!! // Please read related javaDoc
+
+OnUndoListener.onDeleteConfirmed(int action) >>> onActionConfirmed(@Action int action, int event)
+OnUndoListener.onUndoConfirmed(int action) >>> onActionCanceled(@Action int action)
+```
+- Consecutive Undo requests option & improved the general stability. New method to commit one by one the swiped items and undo only the latest action. Also, it will clear the internal memory references at the end of the dismissal event!
+``` java
+.withConsecutive(true/false) // Default value is false (accumulate items to undo)
+```
+- Added the type of **event** with the following cases:
+``` java
+onActionConfirmed(@Action int action, int event);
+- DISMISS_EVENT_SWIPE = 0;       // Snackbar was dismissed via a swipe.
+- DISMISS_EVENT_TIMEOUT = 2;     // Snackbar was dismissed via a timeout.
+- DISMISS_EVENT_MANUAL = 3;      // Snackbar was dismissed via a call to dismiss().
+- DISMISS_EVENT_CONSECUTIVE = 4; // Snackbar was dismissed from a new Snackbar being shown.
+```
+- While the `onActionCanceled` is always called because of event type "action" only (user pressed on snackbar action button) and therefore not provided.
+``` java
+onActionCanceled(@Action int action);
+- DISMISS_EVENT_ACTION = 1;      // Snackbar was dismissed via an action click.
+```
+
+### ❗️ Small breaking changes on sticky header implementation
+- `setStickyHeaderElevation` now accepts only **dpi** value!
+- `OnStickyHeaderChangeListener` receives also the last sticky header position. I couldn't deprecate the method.
+
+### ❕ Removal of all deprecated functions.
+As announced long time ago, deprecated functions and classes are now permanently removed from library. New deprecated methods in this release will be removed in final version.
+
+### New sub-features worth to mention here:
+- Dynamically add and remove listeners.
+- New methods in IFlexible: `getItemViewType()` & `getBubbleText()`;
+- New methods in FlexibleAdapter: `getSubPositionOf()` & `getSameTypePositionOf()`.
+- New utility methods `highlightWords()` & `highlightText()` with multi-span in same text.
+- Upgrade to Support Library v26.
+- Remaining details of changes and **fixes** can be read in [RC3 pre-release page](../releases/tag/5.0.0-rc3).
+
+
+***
+
 
 # To RC2
 ### New interesting features for [**FastScroller**](./5.x-%7C-FastScroller)
