@@ -53,7 +53,7 @@ onActionCanceled(@Action int action);
 - `setStickyHeaderElevation` now accepts only **dpi** value!
 - `OnStickyHeaderChangeListener` receives also the last sticky header position. I couldn't deprecate the method.
 
-### ❕ Removal of all deprecated functions.
+### ❕ Removal of all deprecated functions
 As announced long time ago, deprecated functions and classes are now permanently removed from library. New deprecated methods in this release will be removed in final version.
 
 ### New sub-features worth to mention here:
