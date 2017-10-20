@@ -6,7 +6,7 @@
 
 # To RC3
 ### LiveData Extension
-With RC3 release, I publish also an independent library (in alpha version) to support the new _Android Arch_ library. I would like you will test and eventually give suggestions for improvements. The LiveData extension should simplify the transformation of live items from any Repository to FlexibleAdapter.
+With RC3 release, I publish also an independent library (in beta version) to support the new _Android Arch_ library. I would like you will test and eventually give suggestions for improvements. The LiveData extension should simplify the transformation of live items from any Repository to FlexibleAdapter.
 > :information_source: **Note**: I'll provide documentation and an example of usage soon.
 
 ### Item View Type
