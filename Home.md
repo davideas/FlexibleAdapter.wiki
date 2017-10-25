@@ -106,6 +106,9 @@ Predefined events in an Enumeration
 
 ### Adapter Extensions
 
+- [LiveData](Extensions-%7C-LiveData)*<br>
+Independent extension library to transform LiveData into Adapter items
+
 - [Databinding](Extensions-%7C-Databinding)*<br>
 Independent extension library for Databinding
 
