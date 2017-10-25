@@ -20,7 +20,7 @@ FlexibleAdapter.useTag("OverallAdapter");
 mAdapter = new OverallAdapter(getActivity());
 ```
 
-### ❗️ Revised `UndoHelper`
+### ❗️ Revised [`UndoHelper`](./5.x-%7C-UndoHelper)
 - Deprecated `OnActionListener` in UndoHelper also `onPreAction()` and `onPostAction()`.<br>New comprehensive methods name: **Renamed** the 2 callbacks methods in `OnUndoListener` and **renamed** also the method `remove` series:
 ``` java
 .withAction(int action, OnActionListener listener) >>> .withAction(@Action int action)
