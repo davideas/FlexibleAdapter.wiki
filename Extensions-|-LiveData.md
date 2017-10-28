@@ -2,7 +2,7 @@ This extension is a complement to the new [Android Architecture Components](http
 As we know, the [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel.html) objects are automatically retained during configuration changes so that data they hold is immediately available to the next activity or fragment instance that in turn supplies the Adapter.
 
 ### How it works
-The following sequence diagram evidences the interaction between the various key components that a modern Android App should implement. The provided extension is at the center of logic where the user must implements only 4 methods with 1 line each (see the example below).
+The following sequence diagram evidences the interaction between the various key components that a modern Android App should implement. The provided extension is at the center of logic where the user implements only 4 methods with 1 line each (see the example below).
 <div align="center">
 
 ![LiveData sequence diagram](https://github.com/davideas/FlexibleAdapter/blob/master/screenshots/wiki_livedata.png)
