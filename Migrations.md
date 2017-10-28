@@ -7,7 +7,7 @@
 # To RC3
 ### LiveData Extension
 With RC3 release, I publish also an independent library (in beta version) to support the new _Android Arch_ library. Please, **I would like you will start to use it and eventually give suggestions for improvements**. The LiveData extension should simplify the transformation of live items from _any_ Repository to _any_ Adapter.
-> :information_source: **Note**: Wiki page for [LiveData Extension](./Extensions-%7C-LiveData) is now ready :-)
+> :information_source: **Note**: Wiki page for [LiveData Extension](./Extensions-%7C-LiveData) is now ready 😃
 
 ### Item View Type
 FlexibleAdapter auto-mapping is now based on the return value of `getItemViewType` in `IFlexible`. This gives flexibility to reuse same Layout for multiple item types as explained in [#430](https://github.com/davideas/FlexibleAdapter/issues/430). For who inherits from `AbstractFlexibleItem`, this change is transparent.
