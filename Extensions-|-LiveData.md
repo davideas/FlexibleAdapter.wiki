@@ -46,8 +46,28 @@ public class MessageViewModel
     /* VIEW MODEL IMPLEMENTATION */
     /*---------------------------*/
 
+    /**
+     * Provides "live" items to observe as input for the Adapter.
+     * To call from the UI Controller.
+     * 
+     * Note: you don't need to override this function, it's here only for the
+     * purpose of the extension documentation.
+     *
+     * @return the LiveData to observe with the list of items for the any Adapter.
+     */
+    @NonNull
+    @Override
+    public LiveData<List<HolderMessageItem>> getLiveItems() {
+        return super.getLiveItems();
+    }
+
+    /**
+     * Triggers the loading of the source.
+     * To call from the UI Controller.
+     * 
+     * @param threadId the Source identifier to provide to the repository
+     */
     public void loadMessages(Long threadId) {
-        // Trigger the loading 
         super.loadSource(threadId);
     }
 
