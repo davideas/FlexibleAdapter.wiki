@@ -32,7 +32,7 @@
 - [Payload](5.x-%7C-Payload)
 
 ###### Adapter Extensions
-- [LiveData](Extensions-%7C-LiveData)*
+- [LiveData](Extensions-%7C-LiveData)
 - [Databinding](Extensions-%7C-Databinding)*
 
 ###### Demo App
