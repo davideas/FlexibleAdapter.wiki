@@ -6,7 +6,7 @@
 ***
 
 # To RC4
-### UI Package
+### UI Extension
 Some Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. The package signature remains the same.
 ```
 implementation 'eu.davidea:flexible-adapter-ui:1.0.0-b1'
@@ -50,7 +50,7 @@ void onActionCanceled(@Action int action, List<Integer> positions);
 ```
 Also, fixed the consecutive item swiping when the option is enabled: every swiped item is correctly removed from the RecyclerView.
 
-### New callbacks `onViewAttached()` & `onViewDetached()`
+### New callbacks `onViewAttached` & `onViewDetached`
 New methods callbacks in `IFlexible` interface to support use cases of items with Audio/Video/GiFs.
 `AbstractFlexibleItem` has these new methods _empty_ to speed up the development and the necessary methods _abstract_, so I suggest to extend from this class.
 
@@ -67,6 +67,9 @@ setAnimationOnReverseScrolling(boolean)
 boolean isAnimationOnScrollingEnabled
 boolean isAnimationOnReverseScrollingEnabled
 ```
+
+### `removeListener` can accept the instance
+The method `removeListener(@NonNull Object listener)` can now accept the instance of the listener or the `Class` object (as before) if the instance is not available.
 
 ***
 
