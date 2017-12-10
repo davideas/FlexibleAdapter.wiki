@@ -6,7 +6,7 @@
 ***
 
 # To RC4
-### ❗️  UI Extension
+### ❗️ UI Extension
 Some Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. The package signature remains the same.
 ```
 implementation 'eu.davidea:flexible-adapter-ui:1.0.0-b1'
@@ -21,7 +21,7 @@ eu.davidea.flexibleadapter
   |_ DrawableUtils
   |_ FlexibleUtils
 ```
-### LayoutUtils
+### ❕ LayoutUtils
 Some Util methods are necessary to the Adapter, therefore they are kept in the main library and grouped in the new class `LayoutUtils` moved from `FlexibleUtils`.
 
 ### ❗️ Revised again [`UndoHelper`](./5.x-%7C-UndoHelper)
@@ -68,7 +68,7 @@ boolean isAnimationOnScrollingEnabled
 boolean isAnimationOnReverseScrollingEnabled
 ```
 
-### `removeListener` can accept the instance
+### `removeListener` may accept the instance
 The method `removeListener(@NonNull Object listener)` can now accept the instance of the listener or the `Class` object (as before) if the instance is not available.
 
 ***
