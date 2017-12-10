@@ -6,7 +6,7 @@
 ***
 
 # To RC4
-### UI Extension
+### ❗️  UI Extension
 Some Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. The package signature remains the same.
 ```
 implementation 'eu.davidea:flexible-adapter-ui:1.0.0-b1'
