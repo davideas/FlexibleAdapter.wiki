@@ -48,7 +48,7 @@ void onActionCanceled(@Action int action);
 // to
 void onActionCanceled(@Action int action, List<Integer> positions);
 ```
-Also, fixed the consecutive item swiping: every item swiped is correctly removed from the RecyclerView.
+Also, fixed the consecutive item swiping when the option is enabled: every swiped item is correctly removed from the RecyclerView.
 
 ### New callbacks `onViewAttached()` & `onViewDetached()`
 New methods callbacks in `IFlexible` interface to support use cases of items with Audio/Video/GiFs.
