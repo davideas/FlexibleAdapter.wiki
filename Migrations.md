@@ -1,4 +1,4 @@
-- [From 5.0.0-RC3 ▶️ To 5.0.0-RC4](#to-RC4)
+- [From 5.0.0-RC3 ▶️ To 5.0.0-RC4](#to-RC4) (Due by _December 17, 2017_)
 - [From 5.0.0-RC2 ▶️ To 5.0.0-RC3](#to-RC3)
 - [From 5.0.0-RC1 ▶️ To 5.0.0-RC2](#to-RC2)
 - [From any 5.0.0-beta ▶️ To 5.0.0-RC1](#to-RC1)
@@ -24,15 +24,6 @@ eu.davidea.flexibleadapter
 ### LayoutUtils
 Some Util methods are necessary to the Adapter, therefore they are kept in the main library and grouped in the new class `LayoutUtils` moved from `FlexibleUtils`.
 
-### Independent animation on reverse scrolling
-Forward scrolling and Reverse scrolling are now independent:
-``` java
-setAnimationOnForwardScrolling
-isAnimationOnScrollingEnabled
-isAnimationOnReverseScrollingEnabled
-
-```
-
 ### ❗️ Revised again [`UndoHelper`](./5.x-%7C-UndoHelper)
 New behavior for **`Action.UPDATE`**: now it doesn't remove items anymore:
 - If timeout is over, user is responsible to proceed with a confirmation action (may still be a deletion).
@@ -57,13 +48,27 @@ void onActionCanceled(@Action int action);
 // to
 void onActionCanceled(@Action int action, List<Integer> positions);
 ```
+Also, fixed the consecutive item swiping: every item swiped is correctly removed from the RecyclerView.
 
-Also, fixed the consecutive item swiping every item swiped is correctly removed from the RecyclerView.
-
-### `onViewAttached()` `onViewDetached()`
+### New callbacks `onViewAttached()` & `onViewDetached()`
 New methods callbacks in `IFlexible` interface to support use cases of items with Audio/Video/GiFs.
 `AbstractFlexibleItem` has these new methods _empty_ to speed up the development and the necessary methods _abstract_, so I suggest to extend from this class.
 
+### Independent item animation on reverse scrolling
+Forward scrolling and Reverse scrolling are now independent. Call these methods to enable/disable them:
+``` java
+// deprecated
+setAnimationOnScrolling(boolean)
+boolean isAnimationOnScrollingEnabled
+
+// new
+setAnimationOnForwardScrolling(boolean)
+setAnimationOnReverseScrolling(boolean)
+boolean isAnimationOnScrollingEnabled
+boolean isAnimationOnReverseScrollingEnabled
+```
+
+***
 
 # To RC3
 ### LiveData Extension
