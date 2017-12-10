@@ -6,6 +6,63 @@
 ***
 
 # To RC4
+### UI Package
+Some Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. The package signature remains the same.
+```
+implementation 'eu.davidea:flexible-adapter-ui:1.0.0-b1'
+```
+``` java
+eu.davidea.flexibleadapter
+.helpers
+  |_ ActionModeHelper
+  |_ AnimatorHelper
+  |_ UndoHelper
+.utils
+  |_ DrawableUtils
+  |_ FlexibleUtils
+```
+### LayoutUtils
+Some Util methods are necessary to the Adapter, therefore they are kept in the main library and grouped in the new class `LayoutUtils` moved from `FlexibleUtils`.
+
+### Independent animation on reverse scrolling
+Forward scrolling and Reverse scrolling are now independent:
+``` java
+setAnimationOnForwardScrolling
+isAnimationOnScrollingEnabled
+isAnimationOnReverseScrollingEnabled
+
+```
+
+### ❗️ Revised again [`UndoHelper`](./5.x-%7C-UndoHelper)
+New behavior for **`Action.UPDATE`**: now it doesn't remove items anymore:
+- If timeout is over, user is responsible to proceed with a confirmation action (may still be a deletion).
+- If undo Snackbar button is pressed, the action is cancelled and user should perform a `notifyChange` on those positions.
+- No change for **`Action.REMOVE`**, items are removed automatically.
+``` java
+// Class UndoHelper is now available in package UI, with same signature.
+// More on this in the migration wiki page when ready.
+implementation 'eu.davidea:flexible-adapter-ui:<version>'
+package eu.davidea.flexibleadapter.helpers.UndoHelper;
+
+// Renamed callback interface
+from OnUndoListener to OnActionListener
+
+// Use of the constants from annotation interface "Action" instead of class constants
+constant ACTION_REMOVE to Action.REMOVE
+constant ACTION_UPDATE to Action.UPDATE
+
+// New parameter for method onActionCancelled provides the positions affected
+// by the action (when the action button in Snackbar is pressed)
+void onActionCanceled(@Action int action);
+// to
+void onActionCanceled(@Action int action, List<Integer> positions);
+```
+
+Also, fixed the consecutive item swiping every item swiped is correctly removed from the RecyclerView.
+
+### `onViewAttached()` `onViewDetached()`
+New methods callbacks in `IFlexible` interface to support use cases of items with Audio/Video/GiFs.
+`AbstractFlexibleItem` has these new methods _empty_ to speed up the development and the necessary methods _abstract_, so I suggest to extend from this class.
 
 
 # To RC3
