@@ -7,12 +7,19 @@
 
 # To RC4
 ### ❗️ UI Extension
-Some Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. The package signature remains the same.
+Some Common, Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. **The package signature remains the same with the exception of `AnimatedViewHolder`**.
 ```
 implementation 'eu.davidea:flexible-adapter-ui:1.0.0-b1'
 ```
 ``` java
 eu.davidea.flexibleadapter
+.common
+  |_ FlexibleItemAnimator
+  |_ FlexibleItemDecoration
+  |_ SmoothScrollGridLayoutManager
+  |_ SmoothScrollLinearLayoutManager
+  |_ SmoothScrollStaggeredLayoutManager
+  |_ TopSnappedSmoothScroller
 .helpers
   |_ ActionModeHelper
   |_ AnimatorHelper
@@ -20,6 +27,8 @@ eu.davidea.flexibleadapter
 .utils
   |_ DrawableUtils
   |_ FlexibleUtils
+.viewholders (from eu.davidea)
+  |_ AnimatedViewHolder
 ```
 ### ❕ LayoutUtils
 Some Util methods are necessary to the Adapter, therefore they are kept in the main library and grouped in the new class `LayoutUtils` moved from `FlexibleUtils`.
