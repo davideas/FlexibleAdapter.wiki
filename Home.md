@@ -73,11 +73,14 @@ Asynchronous process with synchronization animations
 Fully customizable entry and scrolling animations<br>
 Coherent with scrolling animations
 
-
-### UI Extensions
-
 - [FastScroller](5.x-%7C-FastScroller)<br>
 Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
+
+- [Payload](5.x-%7C-Payload)<br>
+Predefined events in an Enumeration
+
+
+### UI Extensions
 
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
@@ -94,17 +97,14 @@ Highlight text and Dynamic background colors with ripple
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)<br>
 It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
 
-- [UndoHelper](5.x-%7C-UndoHelper)<br>
-A new way to restore deleted items
-
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)<br>
 Simplify the way to add animators for scroll animations
 
-- [Payload](5.x-%7C-Payload)<br>
-Predefined events in an Enumeration
+- [UndoHelper](5.x-%7C-UndoHelper)<br>
+A new way to restore deleted items
 
 
-### Adapter Extensions
+### Others Adapter Extensions
 
 - [LiveData](Extensions-%7C-LiveData)<br>
 Independent extension library to transform LiveData into Adapter items
