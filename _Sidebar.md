@@ -19,24 +19,23 @@
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)
 - [Search Filter](5.x-%7C-Search-Filter)
 - [Adapter Animations](5.x-%7C-Adapter-Animations)
+- [FastScroller](5.x-%7C-FastScroller)
+- [Payload](5.x-%7C-Payload)
 
 ###### UI Extensions
-- [FastScroller](5.x-%7C-FastScroller)
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
 - [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
-- [UndoHelper](5.x-%7C-UndoHelper)
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)
-- [Payload](5.x-%7C-Payload)
+- [UndoHelper](5.x-%7C-UndoHelper)
 
-###### Adapter Extensions
+###### Others Adapter Extensions
 - [LiveData](Extensions-%7C-LiveData)
 - [Databinding](Extensions-%7C-Databinding)*
 
 ###### Demo App
-
 - [MainActivity &amp; Fragments](5.x-%7C-Demo-App)
 
 \* = _Under revision!_
