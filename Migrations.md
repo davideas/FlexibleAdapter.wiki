@@ -7,7 +7,7 @@
 
 # To RC4
 ### ❗️ UI Extension
-Some Common, Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. **The package signature remains the same with the exception of `AnimatedViewHolder`**.
+Some Common, Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. **The package signature remains the same**.
 ```
 implementation 'eu.davidea:flexible-adapter-ui:1.0.0-b1'
 ```
@@ -27,8 +27,6 @@ eu.davidea.flexibleadapter
 .utils
   |_ DrawableUtils
   |_ FlexibleUtils
-.viewholders (from eu.davidea)
-  |_ AnimatedViewHolder
 ```
 ### ❕ LayoutUtils
 Some Util methods are necessary to the Adapter, therefore they are kept in the main library and grouped in the new class `LayoutUtils` moved from `FlexibleUtils`.
