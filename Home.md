@@ -100,6 +100,9 @@ It's now very easy to add the `ActionMode` and manage multiple selections with _
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)<br>
 Simplify the way to add animators for scroll animations
 
+- [EmptyViewHelper](5.x-%7C-EmptyViewHelper)<br>
+Simplify the handling of empty views.
+
 - [UndoHelper](5.x-%7C-UndoHelper)<br>
 A new way to restore deleted items
 
