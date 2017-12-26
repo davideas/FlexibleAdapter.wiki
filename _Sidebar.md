@@ -29,6 +29,7 @@
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
 - [AnimatorHelper](5.x-%7C-AnimatorHelper)
+- [EmptyViewHelper](5.x-%7C-EmptyViewHelper)
 - [UndoHelper](5.x-%7C-UndoHelper)
 
 ###### Others Adapter Extensions
