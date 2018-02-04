@@ -36,6 +36,22 @@ public boolean onItemClick(View view, int position) {
 }
 ```
 
+### EmptyViewHelper
+Helper class to show an empty view when Recycler View has no items. To better handle FastScroller, initialize this helper class after setting FastScroller to the Adapter. This helper supports:
+- Empty View in normal state.
+- Empty View for no filter result.
+- FastScroller handling if previously set into the Adapter.
+``` java
+// Example for a Fragment.
+// New empty views handling, to set after FastScroller
+new EmptyViewHelper(mAdapter,
+        getView().findViewById(R.id.empty_view),
+        getView().findViewById(R.id.filter_view),
+        (EmptyViewHelper.OnEmptyViewListener) getActivity()); // Optional
+```
+
+***
+
 # To RC4
 ### ❗️ UI Extension
 Some Common, Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. **The package signature remains the same**.
