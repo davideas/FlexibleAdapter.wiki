@@ -36,7 +36,7 @@ public boolean onItemClick(View view, int position) {
 }
 ```
 
-### EmptyViewHelper
+### [EmptyViewHelper](https://github.com/davideas/FlexibleAdapter/wiki/5.x-%7C-EmptyViewHelper)
 Helper class to show an empty view when Recycler View has no items. To better handle FastScroller, initialize this helper class after setting FastScroller to the Adapter. This helper supports:
 - Empty View in normal state.
 - Empty View for no filter result.
