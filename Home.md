@@ -85,7 +85,7 @@ Predefined events in an Enumeration
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
 
-- [Third party Layout Managers](5.x-%7C-Thirds-Layout-Managers)<br>
+- [Thirds Layout Managers](5.x-%7C-Thirds-Layout-Managers)<br>
 Allow thirds Layout Managers to work with FlexibleAdapter
 
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)<br>
