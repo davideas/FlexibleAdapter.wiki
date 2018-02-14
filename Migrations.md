@@ -1,4 +1,4 @@
-- [From 5.0.0-RC4 ▶️ To 5.0.0](#to-final-not-ready-yet)
+- [From 5.0.0-RC4 ▶️ To 5.0.0](#to-final-not-ready-yet) (not ready yet)
 - [From 5.0.0-RC3 ▶️ To 5.0.0-RC4](#to-rc4)
 - [From 5.0.0-RC2 ▶️ To 5.0.0-RC3](#to-rc3)
 - [From 5.0.0-RC1 ▶️ To 5.0.0-RC2](#to-rc2)
@@ -33,6 +33,41 @@ public void onClick(View view) {
 public boolean onItemClick(View view, int position) {
     // Is itemView or innerView? view.getId() == ....
     return ...
+}
+```
+
+### ❗️ Multi filter
+Filter can now be of any type, extending the possibilities to apply a multi filter simultaneously on more fields.
+`IFilterable` signature has now a parameter type, so the `filter()` method can accept the specified custom type.
+New methods will substitute the current when managing the filter:
+
+|Old methods||New methods
+|---|---|---
+|`setSearchText(String)` |`=>`| `setFilter(Serializable)`
+|`String getSearchText()` |`=>`| `Serializable getFilter()`
+|`boolean hasSearchText()` |`=>`| `boolean hasFilter()`
+|`boolean hasNewSearchText(String) |`=>`| `boolean hasNewFilter(Serializable)`
+
+If filter object is of type `String`, automatic _trim_ and _lowercase_ is maintained when setting it.
+Filter object must be of type `Serializable` in order to maintain save/restore instance state on configuration changes. `String` it is.
+
+:warning: **Note:** Old methods have been removed with this release.
+
+#### Example with custom type (multi filter)
+It's your choice to implement an _inclusive_ (any match) or _exclusive_ (all match) filter, here an exclusive example is shown:
+``` java
+public class ... extends ... implements IFilterable<MyFilter> {
+    @Override
+    public boolean filter(MyFilter constraint) {
+        boolean result = true;
+        if (constraint.isElectricCarSet()) {
+            result = this.electric == constraint.isElectric());
+        }
+        if (result && constraint.isPriceSet()) {
+            result = this.price <= constraint.getPrice());
+        }
+        return result;
+    }
 }
 ```
 
