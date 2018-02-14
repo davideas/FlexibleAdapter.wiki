@@ -6,12 +6,24 @@
 
 ***
 # To Final (not ready yet)
+### `DiffUtil` is back
+I've restored the support for `DiffUtil`, because I see better performance on small and medium lists. While for big and very big lists internal calculation is far better managed especially when clearing the filter (lot of notifications). Key methods are:
+``` java
+// FlexibleAdapter
+boolean isAnimateChangesWithDiffUtil();
+setAnimateChangesWithDiffUtil(boolean);
+setDiffUtilCallback(FlexibleAdapter.DiffUtilCallback);
+
+// IFlexible item interface
+shouldNotifyChange(newItem);
+```
+
 ### ❗️ Child view clicks
 The callback onItemClick has now a new paramter: View, which will help to distinguish which view has generated the click event. Most useful for child views in the itemView. Sample usage:
 #### ViewHolder implementation
 ``` java
-// In the constructor. "This" is the ViewHolder instance which
-// already implements the onClick by default
+// To invoke in the constructor. "This" is the ViewHolder instance
+// which already implements the onClick by default
 button.setOnClickListener(this);
 ```
 Optional implementation for custom callbacks:
