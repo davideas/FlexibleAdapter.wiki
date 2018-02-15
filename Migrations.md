@@ -7,7 +7,11 @@
 ***
 # To Final (not ready yet)
 ### `DiffUtil` is back
-I've restored the support for `DiffUtil`, because I see better performance on small and medium lists. While for big and very big lists internal calculation is far better managed especially when clearing the filter (lot of notifications). Key methods are:
+I've restored the support for `DiffUtil`, because it is still an acceptable solution. Still, the internal calculation seems faster on real devices even if it gives worst results on emulator (the desktop CPU is more advanced than device CPU). However, both solutions are again available.
+
+:information_source: **Tip:** _It's up to the developer, to choose which method to adopt, which flag to enable/disable in any case and sub-case._
+
+Key methods are:
 ``` java
 // FlexibleAdapter
 boolean isAnimateChangesWithDiffUtil();
