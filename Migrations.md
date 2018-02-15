@@ -7,7 +7,7 @@
 ***
 # To Final (not ready yet)
 ### `DiffUtil` is back
-I've restored the support for `DiffUtil`, because it is still an acceptable solution. Still, the internal calculation seems faster on real devices even if it gives worst results on emulator (the desktop CPU is more advanced than device CPU). However, both solutions are again available.
+I've restored the support for `DiffUtil`, because it is still an acceptable solution. Still, the internal calculation seems faster on real devices even if it gives worst results on emulator. However, both solutions are again available.
 
 :information_source: **Tip:** _It's up to the developer, to choose which method to adopt, which flag to enable/disable in any case and sub-case._
 
