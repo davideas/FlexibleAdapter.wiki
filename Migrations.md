@@ -38,9 +38,9 @@ public boolean onItemClick(View view, int position) {
 ```
 
 ### ❗️ Multi filter
-Filter can now be of any type, extending the possibilities to apply a multi filter simultaneously on more fields.
+Filter can now be of any type, extending the possibility to apply a multi filter simultaneously on more fields.
 `IFilterable` signature has now a parameter type, so the `filter()` method can accept the specified custom type.
-New methods will substitute the current when managing the filter:
+New methods substitute the old one when managing the filter:
 
 |Old methods||New methods
 |---|---|---
@@ -54,7 +54,7 @@ Filter object must be of type `Serializable` in order to maintain save/restore i
 
 :warning: **Warning:** 
 - Old methods have been removed with this release.
-- Always specify _parameter class type_ for `FlexibleAdapter<type>` to allow to recognize the filter type!
+- Always specify _parameter class type_ for `FlexibleAdapter<common-item-type>` to allow to recognize also the filter type! Also in the activity/fragment!
 
 #### Example with custom type (multi filter)
 It's your choice to implement an _inclusive_ (any match) or _exclusive_ (all match) filter, here an exclusive example is shown:
