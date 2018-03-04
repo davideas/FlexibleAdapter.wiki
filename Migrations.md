@@ -6,24 +6,8 @@
 
 ***
 # To Final (not ready yet)
-### `DiffUtil` is back
-I've restored the support for `DiffUtil`, because it is still an acceptable solution. Still, the internal calculation seems faster on real devices even if it gives worst results on emulator. However, both solutions are again available.
-
-:information_source: **Tip:** _It's up to the developer, to choose which method to adopt, which flag to enable/disable in any case and sub-case._
-
-Key methods are:
-``` java
-// FlexibleAdapter
-boolean isAnimateChangesWithDiffUtil();
-setAnimateChangesWithDiffUtil(boolean);
-setDiffUtilCallback(FlexibleAdapter.DiffUtilCallback);
-
-// IFlexible item interface
-shouldNotifyChange(newItem);
-```
-
 ### ❗️ Child view clicks
-The callback onItemClick has now a new paramter: View, which will help to distinguish which view has generated the click event. Most useful for child views in the itemView. Sample usage:
+The callback onItemClick has now a new paramter: `View`, that will help to distinguish which view has generated the click event. Most useful for child views in the itemView. Sample usage:
 #### ViewHolder implementation
 ``` java
 // To invoke in the constructor. "This" is the ViewHolder instance
@@ -44,6 +28,7 @@ public void onClick(View view) {
 }
 ```
 #### OnItemClickListener implementation
+:warning: **Warning:** Old method `onItemClick(int position)` has been removed with this release.
 ``` java
 @Override
 public boolean onItemClick(View view, int position) {
@@ -67,7 +52,9 @@ New methods will substitute the current when managing the filter:
 If filter object is of type `String`, automatic _trim_ and _lowercase_ is maintained when setting it.
 Filter object must be of type `Serializable` in order to maintain save/restore instance state on configuration changes. `String` it is.
 
-:warning: **Note:** Old methods have been removed with this release.
+:warning: **Warning:** 
+- Old methods have been removed with this release.
+- Always specify _parameter class type_ for `FlexibleAdapter<type>` to allow to recognize the filter type!
 
 #### Example with custom type (multi filter)
 It's your choice to implement an _inclusive_ (any match) or _exclusive_ (all match) filter, here an exclusive example is shown:
@@ -84,6 +71,24 @@ public class ... extends ... implements IFilterable<MyFilter> {
         }
         return result;
     }
+
+    @Override WRONG
+    public void bindViewHolder(FlexibleAdapter adapter, // Wrong! (missing type parameter)
+                               MyViewHolder holder,
+                               int position,
+                               List payloads) {         // Wrong! (missing type parameter)
+        // Incopatible types: Required: 'com.x.y.z.MyFilter' Found: 'java.io.Serializable',
+        MyFilter filter = adapter.getFilter(MyFilter.class);
+    }
+
+    @Override CORRECT
+    public void bindViewHolder(FlexibleAdapter<IFlexible> adapter, // Type must be IFlexible
+                               MyViewHolder holder,
+                               int position,
+                               List<Object> payloads) {            // Type must be Object
+        // getFilter() can now recognize the type and can return MyFilter type
+        MyFilter filter = adapter.getFilter(MyFilter.class);
+    }
 }
 ```
 
@@ -99,6 +104,22 @@ new EmptyViewHelper(mAdapter,
         getView().findViewById(R.id.empty_view),
         getView().findViewById(R.id.filter_view),
         (EmptyViewHelper.OnEmptyViewListener) getActivity()); // Optional
+```
+
+### `DiffUtil` is back
+I've restored the support for `DiffUtil`, because it is still an acceptable solution, even though, the internal calculation seems faster on real devices but it gives worst results on emulator. However, both solutions are again available.
+
+:information_source: **Tip:** _It's up to the developer, to choose which method to adopt, which flag to enable/disable in any case and sub-case._
+
+Key methods are:
+``` java
+// FlexibleAdapter
+boolean isAnimateChangesWithDiffUtil();
+setAnimateChangesWithDiffUtil(boolean);
+setDiffUtilCallback(FlexibleAdapter.DiffUtilCallback);
+
+// IFlexible item interface
+shouldNotifyChange(newItem);
 ```
 
 ***
