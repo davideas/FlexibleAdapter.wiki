@@ -122,6 +122,8 @@ setDiffUtilCallback(FlexibleAdapter.DiffUtilCallback);
 shouldNotifyChange(newItem);
 ```
 
+### Fixes and others changes can be read in [5.0.0 release page](../releases/tag/5.0.0).
+
 ***
 
 # To RC4
