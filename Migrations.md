@@ -54,7 +54,7 @@ Filter object must be of type `Serializable` in order to maintain save/restore i
 
 :warning: **Warning:** 
 - Old methods have been removed with this release.
-- Always specify _parameter class type_ for `FlexibleAdapter<common-item-type>` to allow to recognize also the filter type! Also in the activity/fragment!
+- Always specify _parameter class type_ for `FlexibleAdapter<common-item-type>` to allow to recognize also the filter type! Do it in the activity/fragment as well!
 
 #### Example with custom type (multi filter)
 It's your choice to implement an _inclusive_ (any match) or _exclusive_ (all match) filter, here an exclusive example is shown:
