@@ -44,10 +44,10 @@ New methods will substitute the current when managing the filter:
 
 |Old methods||New methods
 |---|---|---
-|`setSearchText(String)` |`=>`| `setFilter(Serializable)`
-|`String getSearchText()` |`=>`| `Serializable getFilter()`
-|`boolean hasSearchText()` |`=>`| `boolean hasFilter()`
-|`boolean hasNewSearchText(String) |`=>`| `boolean hasNewFilter(Serializable)`
+|`setSearchText(String)` |`->`| `setFilter(Serializable)`
+|`String getSearchText()` |`->`| `MyFilter getFilter(MyFilter.class)`
+|`boolean hasSearchText()` |`->`| `boolean hasFilter()`
+|`boolean hasNewSearchText(String) |`->`| `boolean hasNewFilter(Serializable)`
 
 If filter object is of type `String`, automatic _trim_ and _lowercase_ is maintained when setting it.
 Filter object must be of type `Serializable` in order to maintain save/restore instance state on configuration changes. `String` it is.
@@ -72,20 +72,20 @@ public class ... extends ... implements IFilterable<MyFilter> {
         return result;
     }
 
-    @Override WRONG
-    public void bindViewHolder(FlexibleAdapter adapter, // Wrong! (missing type parameter)
+    @Override **WRONG**
+    public void bindViewHolder(FlexibleAdapter adapter, // Wrong! (missing item type)
                                MyViewHolder holder,
                                int position,
-                               List payloads) {         // Wrong! (missing type parameter)
-        // Incopatible types: Required: 'com.x.y.z.MyFilter' Found: 'java.io.Serializable',
+                               List payloads) {         // Wrong! (missing list type)
+        // Incompatible types: Required 'com.x.y.z.MyFilter' Found 'java.io.Serializable'
         MyFilter filter = adapter.getFilter(MyFilter.class);
     }
 
-    @Override CORRECT
-    public void bindViewHolder(FlexibleAdapter<IFlexible> adapter, // Type must be IFlexible
+    @Override **CORRECT**
+    public void bindViewHolder(FlexibleAdapter<IFlexible> adapter, // Must be IFlexible
                                MyViewHolder holder,
                                int position,
-                               List<Object> payloads) {            // Type must be Object
+                               List<Object> payloads) {            // Must be Object
         // getFilter() can now recognize the type and can return MyFilter type
         MyFilter filter = adapter.getFilter(MyFilter.class);
     }
@@ -128,7 +128,7 @@ shouldNotifyChange(newItem);
 ### ❗️ UI Extension
 Some Common, Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. **The package signature remains the same**.
 ```
-implementation 'eu.davidea:flexible-adapter-ui:1.0.0-b1'
+implementation 'eu.davidea:flexible-adapter-ui:x.y.z'
 ```
 ``` java
 eu.davidea.flexibleadapter
