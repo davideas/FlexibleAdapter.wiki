@@ -22,7 +22,7 @@
 - [FastScroller](5.x-%7C-FastScroller)
 - [Payload](5.x-%7C-Payload)
 
-###### UI Extensions
+###### UI extensions :eyeglasses:
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
 - [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)
@@ -32,7 +32,7 @@
 - [EmptyViewHelper](5.x-%7C-EmptyViewHelper)
 - [UndoHelper](5.x-%7C-UndoHelper)
 
-###### Others Adapter Extensions
+###### Others _experimental_ extensions
 - [LiveData](Extensions-%7C-LiveData)
 - [Databinding](Extensions-%7C-Databinding)*
 
