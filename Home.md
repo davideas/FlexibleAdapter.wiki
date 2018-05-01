@@ -80,7 +80,7 @@ Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 Predefined events in an Enumeration
 
 
-### UI Extensions
+### UI Extension :eyeglasses:
 
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
@@ -92,7 +92,7 @@ Allow thirds Layout Managers to work with FlexibleAdapter
 Advanced item decoration that can display the Section gaps, item offsets and custom dividers
 
 - [Utils](5.x-%7C-Utils)<br>
-Highlight text and Dynamic background colors with ripple
+Highlight text, accent color fetching and Dynamic background colors with ripple
 
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)<br>
 It's now very easy to add the `ActionMode` and manage multiple selections with _FlexibleAdapter_
@@ -107,7 +107,7 @@ Simplify the handling of empty views.
 A new way to restore deleted items
 
 
-### Others Adapter Extensions
+### Others _Experimental_ Extensions
 
 - [LiveData](Extensions-%7C-LiveData)<br>
 Independent extension library to transform LiveData into Adapter items
