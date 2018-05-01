@@ -71,10 +71,10 @@ Asynchronous process with synchronization animations
 
 - [Adapter Animations](5.x-%7C-Adapter-Animations)<br>
 Fully customizable entry and scrolling animations<br>
-Coherent with scrolling animations
+Item animation coherent with scrolling animations
 
 - [FastScroller](5.x-%7C-FastScroller)<br>
-Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
+Imported library, but improved a lot in order to fit into _FlexibleAdapter_
 
 - [Payload](5.x-%7C-Payload)<br>
 Predefined events in an Enumeration
