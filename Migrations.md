@@ -94,10 +94,18 @@ public class ... extends ... implements IFilterable<MyFilter> {
 ```
 
 ### ❕ [`EmptyViewHelper`](https://github.com/davideas/FlexibleAdapter/wiki/5.x-%7C-EmptyViewHelper)
-Helper class to show an empty view when Recycler View has no items. To better handle FastScroller, initialize this helper class after setting FastScroller to the Adapter. This helper supports:
+Helper class to show an empty view when Recycler View has no items. To better handle FastScroller, initialize this helper class _after_ setting FastScroller to the Adapter. This helper supports:
 - Empty View in normal state.
 - Empty View for no filter result.
 - FastScroller handling if previously set into the Adapter.
+
+This Helper class is very simple: User provides pre-configured empty views for _data_ and _filter_ results, the helper will show and hide the views in accordance with the Adapter callbacks. Usage:
+
+**Class location** :eyeglasses:
+``` java
+eu.davidea.flexibleadapter.helpers
+  |_ EmptyViewHelper
+```
 
 **Include** your custom layout _after_ RecyclerView widget:
 ``` xml
@@ -110,15 +118,14 @@ Helper class to show an empty view when Recycler View has no items. To better ha
 <!-- EmptyView layout for RV when filter has empty result -->
 <include layout="@layout/filter_view"/>
 ```
-**Package location** :eyeglasses:
+> Examples: [empty_view.xml](https://github.com/davideas/FlexibleAdapter/blob/master/flexible-adapter-app/src/main/res/layout/empty_view.xml), [filter_view.xml](https://github.com/davideas/FlexibleAdapter/blob/master/flexible-adapter-app/src/main/res/layout/filter_view.xml)
+
+**Usage** (with fragments)<br>
 ``` java
-eu.davidea.flexibleadapter.helpers
-  |_ EmptyViewHelper
-```
-**Usage**
-``` java
-// Example for a Fragment.
-// New empty views handling, to set after FastScroller!
+// Minimum usage
+EmptyViewHelper.create(mAdapter, getView().findViewById(R.id.empty_view));
+
+// Extended usage
 EmptyViewHelper.create(mAdapter,
         getView().findViewById(R.id.empty_view),
         getView().findViewById(R.id.filter_view),
