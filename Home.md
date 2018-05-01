@@ -76,6 +76,9 @@ Item animation coherent with scrolling animations
 - [FastScroller](5.x-%7C-FastScroller)<br>
 Imported library, but improved a lot in order to fit into _FlexibleAdapter_
 
+- [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)<br>
+Allow thirds Layout Managers to work with FlexibleAdapter
+
 - [Payload](5.x-%7C-Payload)<br>
 Predefined events in an Enumeration
 
@@ -84,9 +87,6 @@ Predefined events in an Enumeration
 
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
-
-- [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)<br>
-Allow thirds Layout Managers to work with FlexibleAdapter
 
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)<br>
 Advanced item decoration that can display the Section gaps, item offsets and custom dividers
