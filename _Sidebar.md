@@ -20,11 +20,11 @@
 - [Search Filter](5.x-%7C-Search-Filter)
 - [Adapter Animations](5.x-%7C-Adapter-Animations)
 - [FastScroller](5.x-%7C-FastScroller)
+- [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)
 - [Payload](5.x-%7C-Payload)
 
 ###### UI extensions :eyeglasses:
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
-- [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)
 - [Flexible Item Decoration](5.x-%7C-Flexible-Item-Decoration)
 - [Utils](5.x-%7C-Utils)
 - [ActionModeHelper](5.x-%7C-ActionModeHelper)
