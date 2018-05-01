@@ -177,7 +177,7 @@ eu.davidea.flexibleadapter
   |_ FlexibleUtils
 ```
 ### ❕ LayoutUtils
-Some Util methods are necessary to the Adapter, therefore they are kept in the main library and grouped in the new class `LayoutUtils` moved from `FlexibleUtils`.
+Some Util methods are needed by the Adapter, therefore they are kept in the main library and grouped in the new class `LayoutUtils` moved from `FlexibleUtils`.
 
 ### ❗️ Revised again [`UndoHelper`](./5.x-%7C-UndoHelper)
 New behavior for **`Action.UPDATE`**: now it doesn't remove items anymore:
