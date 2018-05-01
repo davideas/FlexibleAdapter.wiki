@@ -19,10 +19,11 @@ Optional implementation for custom callbacks:
 @Override
 public void onClick(View view) {
     if (view.getId() == R.id.buttonId) {
-        // Button inner view click: do something.
-        // For example: call another custom callback
+        // Button inner-view click: do something.
+        // For example, call another custom callback.
     } else {
-        // Item view click
+        // Item view click.
+        // Automatic callback to Activity/Fragment implementation.
         super.onClick(view);
     }
 }
@@ -97,13 +98,32 @@ Helper class to show an empty view when Recycler View has no items. To better ha
 - Empty View in normal state.
 - Empty View for no filter result.
 - FastScroller handling if previously set into the Adapter.
+
+**Include** your custom layout _after_ RecyclerView widget:
+``` xml
+<android.support.v7.widget.RecyclerView
+    .../>
+
+<!-- EmptyView layout for RV when empty -->
+<include layout="@layout/empty_view"/>
+
+<!-- EmptyView layout for RV when filter has empty result -->
+<include layout="@layout/filter_view"/>
+```
+**Package location** :eyeglasses:
+``` java
+eu.davidea.flexibleadapter.helpers
+  |_ EmptyViewHelper
+```
+**Usage**
 ``` java
 // Example for a Fragment.
-// New empty views handling, to set after FastScroller
-new EmptyViewHelper(mAdapter,
+// New empty views handling, to set after FastScroller!
+EmptyViewHelper.create(mAdapter,
         getView().findViewById(R.id.empty_view),
         getView().findViewById(R.id.filter_view),
-        (EmptyViewHelper.OnEmptyViewListener) getActivity()); // Optional
+        // Optional in case of further customization
+        (EmptyViewHelper.OnEmptyViewListener) getActivity());
 ```
 
 ### `DiffUtil` is back
@@ -144,7 +164,6 @@ eu.davidea.flexibleadapter
 .helpers
   |_ ActionModeHelper
   |_ AnimatorHelper
-  |_ EmptyViewHelper
   |_ UndoHelper
 .utils
   |_ DrawableUtils
