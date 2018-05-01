@@ -80,7 +80,7 @@ Imported library, but improved a lot and modified to fit into _FlexibleAdapter_
 Predefined events in an Enumeration
 
 
-### UI Extension :eyeglasses:
+### UI extension :eyeglasses:
 
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)<br>
 Layout Managers that support Smooth scrolling
@@ -107,7 +107,7 @@ Simplify the handling of empty views.
 A new way to restore deleted items
 
 
-### Others _Experimental_ Extensions
+### Others _experimental_ extensions
 
 - [LiveData](Extensions-%7C-LiveData)<br>
 Independent extension library to transform LiveData into Adapter items
