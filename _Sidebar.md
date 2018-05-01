@@ -18,8 +18,8 @@
 - [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)
 - [Search Filter](5.x-%7C-Search-Filter)
-- [Adapter Animations](5.x-%7C-Adapter-Animations)
 - [FastScroller](5.x-%7C-FastScroller)
+- [Adapter Animations](5.x-%7C-Adapter-Animations)
 - [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)
 - [Payload](5.x-%7C-Payload)
 
