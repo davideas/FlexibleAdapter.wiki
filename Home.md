@@ -69,12 +69,12 @@ How to automatically load more items on the top OR on the bottom of the list (wi
 - [Search Filter](5.x-%7C-Search-Filter)<br>
 Asynchronous process with synchronization animations
 
+- [FastScroller](5.x-%7C-FastScroller)<br>
+Imported library, but improved a lot in order to fit into _FlexibleAdapter_
+
 - [Adapter Animations](5.x-%7C-Adapter-Animations)<br>
 Fully customizable entry and scrolling animations<br>
 Item animation coherent with scrolling animations
-
-- [FastScroller](5.x-%7C-FastScroller)<br>
-Imported library, but improved a lot in order to fit into _FlexibleAdapter_
 
 - [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)<br>
 Allow thirds Layout Managers to work with FlexibleAdapter
