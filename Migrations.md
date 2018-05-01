@@ -127,7 +127,7 @@ shouldNotifyChange(newItem);
 ***
 
 # To RC4
-### ❗️ UI Extension
+### ❗️ UI extension :eyeglasses:
 Some Common, Helper and Util classes have been moved to a new library: this made the Adapter library thinner and without the direct dependency of Support Design library. **The package signature remains the same**.
 ```
 implementation 'eu.davidea:flexible-adapter-ui:x.y.z'
