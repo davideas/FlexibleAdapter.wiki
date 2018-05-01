@@ -144,6 +144,7 @@ eu.davidea.flexibleadapter
 .helpers
   |_ ActionModeHelper
   |_ AnimatorHelper
+  |_ EmptyViewHelper
   |_ UndoHelper
 .utils
   |_ DrawableUtils
