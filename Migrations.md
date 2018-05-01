@@ -7,7 +7,7 @@
 ***
 # To Final
 ### ❗️ Child view clicks
-The callback onItemClick has now a new paramter: `View`, that will help to distinguish which view has generated the click event. Most useful for child views in the itemView. Sample usage:
+The callback onItemClick has now a new parameter: `View`, that will help to distinguish which view has generated the click event. Most useful for child views in the itemView. Sample usage:
 #### ViewHolder implementation
 ``` java
 // To invoke in the constructor. "This" is the ViewHolder instance
