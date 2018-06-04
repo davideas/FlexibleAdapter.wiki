@@ -41,7 +41,7 @@ public boolean onItemClick(View view, int position) {
 ### ❗️ Multi filter
 Filter can now be of any type, extending the possibility to apply a multi filter simultaneously on more fields.
 `IFilterable` signature has now a parameter type, so the `filter()` method can accept the specified custom type.
-New methods substitute the old one when managing the filter:
+New methods substitute the old ones when managing the filter:
 
 |Old methods||New methods
 |---|---|---
