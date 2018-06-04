@@ -40,7 +40,7 @@ public boolean onItemClick(View view, int position) {
 
 ### ❗️ Multi filter
 Filter can now be of any type, extending the possibility to apply a multi filter simultaneously on more fields.
-`IFilterable` signature has now a parameter type, so the `filter()` method can accept the specified custom type.
+`IFilterable` signature has now a parameter type, so the `filter()` method can accept the specified custom type.<br>
 New methods substitute the old ones when managing the filter:
 
 |Old methods||New methods
@@ -48,7 +48,7 @@ New methods substitute the old ones when managing the filter:
 |`setSearchText(String)` |`->`| `setFilter(Serializable)`
 |`String getSearchText()` |`->`| `MyFilter getFilter(MyFilter.class)`
 |`boolean hasSearchText()` |`->`| `boolean hasFilter()`
-|`boolean hasNewSearchText(String) |`->`| `boolean hasNewFilter(Serializable)`
+|`boolean hasNewSearchText(String)` |`->`| `boolean hasNewFilter(Serializable)`
 
 If filter object is of type `String`, automatic _trim_ and _lowercase_ is maintained when setting it.
 Filter object must be of type `Serializable` in order to maintain save/restore instance state on configuration changes. `String` it is.
