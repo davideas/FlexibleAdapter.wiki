@@ -3,15 +3,7 @@
 ###### The basics
 - [Library structure](./5.x-%7C-Library-Structure)
 - [Setting Up](./5.x-%7C-Setting-Up)
-- [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)
-- [Item interfaces](./5.x-%7C-Item-Interfaces)
-- [ViewHol-Swipe)
-- [EndlessScroll / On Load More](5.x-%7C-On-Load-More)
-- [Search Filter](5.x-%7C-Search-Filter)
-- [FastScroller](5.x-%7C-FastScroller)
-- [Adapter Animations](5.x-%7C-Adapter-Animations)
-- [Third party Layout Managers](5.x-%7C-Third-party-Layout-Managers)
-- [Payload](5.x-%7C-Payload)
+- [Se
 
 ###### UI extensions :eyeglasses:
 - [Smooth Layout Managers](5.x-%7C-Smooth-Layout-Managers)
