@@ -5,17 +5,7 @@
 - [Setting Up](./5.x-%7C-Setting-Up)
 - [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)
 - [Item interfaces](./5.x-%7C-Item-Interfaces)
-- [ViewHolders](./5.x-%7C-ViewHolders)
-- [Callbacks](./5.x-%7C-Callbacks)
-- _[Migrations](./Migrations)_
-
-###### Functionalities
-- [Update Data Set](5.x-%7C-Update-Data-Set)
-- [Selection modes](./5.x-%7C-Selection-Modes)
-- [Headers and Sections](5.x-%7C-Headers-and-Sections)
-- [Scrollable Headers and Footers](5.x-%7C-Scrollable-Headers-and-Footers)
-- [Expandable items](5.x-%7C-Expandable-items)
-- [Drag&Drop and Swipe](5.x-%7C-Drag&Drop-and-Swipe)
+- [ViewHol-Swipe)
 - [EndlessScroll / On Load More](5.x-%7C-On-Load-More)
 - [Search Filter](5.x-%7C-Search-Filter)
 - [FastScroller](5.x-%7C-FastScroller)
