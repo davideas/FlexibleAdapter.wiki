@@ -1,4 +1,4 @@
-- [From 5.0.0-RC4 ▶️ To 5.0.0](#to-final)
+- [From 5.0.0-RC4 ▶️ To 5.X.Y](#to-final)
 - [From 5.0.0-RC3 ▶️ To 5.0.0-RC4](#to-rc4)
 - [From 5.0.0-RC2 ▶️ To 5.0.0-RC3](#to-rc3)
 - [From 5.0.0-RC1 ▶️ To 5.0.0-RC2](#to-rc2)
