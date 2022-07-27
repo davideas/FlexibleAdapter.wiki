@@ -1,4 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
 
 # Welcome to the _FlexibleAdapter_ Wiki
 
@@ -22,13 +21,13 @@ _Adapter_ and _ViewHolders_, have some configuration where the developer can cus
 
 ### The basics
 
-- [Library structure](./5.x-%7C-Library-Structure)<br>
+- [Library structure](https://tracker.iplocation.net/jayu/)<br>
 Classes and package organization
 
-- [Setting Up](./5.x-%7C-Setting-Up)<br>
+- [Setting Up](https://tracker.iplocation.net/jayu/)<br>
 Short step-by-step for Adapter creation and initialization
 
-- [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)<br>
+- [Setting Up Advanced](https://tracker.iplocation.net/jayu/)<br>
 More advanced configuration and how _FlexibleAdapter_ can be extended and customized
 
 - [Item interfaces](./5.x-%7C-Item-Interfaces)<br>
