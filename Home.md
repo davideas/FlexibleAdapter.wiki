@@ -1,4 +1,3 @@
-
 # Welcome to the _FlexibleAdapter_ Wiki
 
 The library has been completely rebuilt, deeply optimized and classes refactored in order to have a multitude of functionalities inside an <u>unique library</u>, without the need to adapt the code among not compatible third libraries.
@@ -21,13 +20,13 @@ _Adapter_ and _ViewHolders_, have some configuration where the developer can cus
 
 ### The basics
 
-- [Library structure](https://tracker.iplocation.net/jayu/)<br>
+- [Library structure](./5.x-%7C-Library-Structure)<br>
 Classes and package organization
 
-- [Setting Up](https://tracker.iplocation.net/jayu/)<br>
+- [Setting Up](./5.x-%7C-Setting-Up)<br>
 Short step-by-step for Adapter creation and initialization
 
-- [Setting Up Advanced](https://tracker.iplocation.net/jayu/)<br>
+- [Setting Up Advanced](./5.x-%7C-Setting-Up-Advanced)<br>
 More advanced configuration and how _FlexibleAdapter_ can be extended and customized
 
 - [Item interfaces](./5.x-%7C-Item-Interfaces)<br>
