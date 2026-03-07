@@ -33,9 +33,7 @@
  
  ###### Others _experimental_ extensions
  - [LiveData](Extensions-%7C-LiveData)
- - [Databinding](Extensions-%7C-Databinding)*
+ - [Databinding](Extensions-%7C-Databinding)
  
  ###### Demo App
  - [MainActivity &amp; Fragments](5.x-%7C-Demo-App)
- 
- \* = _Under revision!_
